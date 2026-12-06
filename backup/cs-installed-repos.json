@@ -1,0 +1,66 @@
+{
+  "source": "CS3_Backup_2026_11_15_16_23.txt (Mi Box 3 192.168.1.7)",
+  "exportedAt": "2026-12-06",
+  "repos": [
+    {
+      "name": "DiziPal & NeonSpor | sarapcanagii",
+      "url": "https://raw.githubusercontent.com/sarapcanagii/Pitipitii/master/repo.json",
+      "iconUrl": null
+    },
+    {
+      "name": "Nikyokki",
+      "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/refs/heads/master/repo.json",
+      "iconUrl": null
+    },
+    {
+      "name": "Kraptor'un CloudStream Reposu | @kraptor123",
+      "url": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/refs/heads/master/repo.json",
+      "iconUrl": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/refs/heads/master/.github/icons/logo/kraptorfavicon.png"
+    },
+    {
+      "name": "Phisher Repo",
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
+      "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/RepoIcon.png"
+    },
+    {
+      "name": "Turkish Providers Repository | @feroxxcs3",
+      "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/refs/heads/builds/repo.json",
+      "iconUrl": null
+    },
+    {
+      "name": "Latte - Sinetech.TR",
+      "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/refs/heads/main/repo.json",
+      "iconUrl": null
+    },
+    {
+      "name": "Makoto'nun Cloudstream Reposu",
+      "url": "https://raw.githubusercontent.com/Sertel392/Makotogecici/refs/heads/main/repo.json",
+      "iconUrl": null
+    },
+    {
+      "name": "Ayzenin Reposu",
+      "url": "https://raw.githubusercontent.com/ByAyzen/AyzenCS3/refs/heads/builds/repo.json",
+      "iconUrl": "https://raw.githubusercontent.com/ByAyzen/AyzenCS3/refs/heads/master/Repologo.png"
+    },
+    {
+      "name": "Cs-GizliKeyif +18 | @kraptor123",
+      "url": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/refs/heads/master/repo.json",
+      "iconUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-GizliKeyif/refs/heads/master/.github/logo/gizlikeyif.png"
+    },
+    {
+      "name": "Türk Mega Repo",
+      "url": "https://raw.githubusercontent.com/Kraptor123/TurkMegaRepo/refs/heads/master/repo.json",
+      "iconUrl": null
+    },
+    {
+      "name": "cs-karma",
+      "url": "https://raw.githubusercontent.com/Kraptor123/cs-Karma/refs/heads/master/repo.json",
+      "iconUrl": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/refs/heads/master/.github/logo/cskarma.png"
+    },
+    {
+      "name": "Türkçe Cloudstream Eklentileri",
+      "url": "https://raw.githubusercontent.com/caca1403/cloudstream-cagi-eklenti/main/repo.json",
+      "iconUrl": null
+    }
+  ]
+}

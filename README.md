@@ -4,12 +4,21 @@ Nuvio için **yerel JavaScript sağlayıcı deposu**. Mobil, TV ve Android dahil
 Nuvio'nun tam (sideload) sürümlerinde çalışır. Sağlayıcı kodları cihazda
 Nuvio'nun kendi JavaScript motorunda çalışır; harici sunucu veya hesap gerekmez.
 
-## Nuvio'ya ekle
+## Adresler (kopyala-yapıştır)
 
-Aşağıdaki adresi kopyala:
-
+**Nuvio (Mobil + TV + Android, JS plugin manifest):**
 ```
 https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/manifest.json
+```
+
+**CloudStream / Nuvio TV CS3 depo (plugins.json):**
+```
+https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/plugins.json
+```
+
+**CloudStream repo manifest (alternatif):**
+```
+https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/repo.json
 ```
 
 ### Nuvio Mobile (Android / iPhone, tam sürüm)
