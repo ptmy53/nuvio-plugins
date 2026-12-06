@@ -1,7 +1,7 @@
 {
   "name": "PT Nuvio Türkçe",
-  "version": "1.0.0",
-  "description": "Türkçe film, dizi ve anime için Nuvio yerel JavaScript sağlayıcıları. Mobil, TV ve Android dahil tüm Nuvio tam sürümlerinde çalışır.",
+  "version": "1.1.0",
+  "description": "Türkçe film, dizi ve anime için Nuvio yerel JavaScript sağlayıcıları (164). Mobil, TV ve Android dahil tüm Nuvio tam sürümlerinde çalışır.",
   "author": "ptmy53",
   "scrapers": [
     {
@@ -24,10 +24,30 @@
       ]
     },
     {
+      "id": "aniarsiv",
+      "name": "Aniarsiv",
+      "description": "aniarsiv Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/aniarsiv.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "animecix",
       "name": "AnimeciX",
-      "description": "TauVideo altyapısıyla binlerce anime bölümü (1080p, 720p, 480p direct MP4).",
-      "version": "1.8.36",
+      "description": "AnimeciX (animecix.tv) ve TauVideo üzerinden Türkçe altyazılı anime dizi ve filmleri (1080p MP4).",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "tv",
@@ -63,10 +83,30 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "animeler",
+      "name": "Animeler",
+      "description": "animeler Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/animeler.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "animeprax",
       "name": "AnimePraX",
-      "description": "Sibnet, OK.ru ve Dailymotion üzerinden Türkçe anime akışları.",
-      "version": "1.8.36",
+      "description": "AnimePraX (animeprax.com) Sibnet, OK.ru, Dailymotion ve DiziWatch yedekli Türkçe anime arşivi.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "tv",
@@ -104,10 +144,50 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "animetr",
+      "name": "Animetr",
+      "description": "animetr Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/animetr.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "animexe",
+      "name": "Animexe",
+      "description": "animexe Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/animexe.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "animom",
       "name": "AniMOM",
-      "description": "HDPlayer HLS, Sibnet ve YourUpload üzerinden Türkçe anime akışları.",
-      "version": "1.8.36",
+      "description": "AniMOM (animom.org) HDPlayer, Sibnet, YourUpload ve DiziWatch yedekli Türkçe anime arşivi.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "tv",
@@ -120,7 +200,7 @@
         "mp4",
         "hls"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=animom.org&sz=128",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/logo_1_transparent.png",
       "contentLanguage": [
         "tr"
       ],
@@ -147,8 +227,8 @@
     {
       "id": "anizium",
       "name": "Anizium",
-      "description": "4K & 1080p Türkçe Dublaj ve Altyazılı Anime Kaynağı (Doğrudan MP4 + WebVTT).",
-      "version": "1.8.36",
+      "description": "Anizium (anizium.co) 4K & 1080p Türkçe Dublaj/Altyazılı anime akışları ve WebVTT altyazıları.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "tv",
@@ -160,7 +240,7 @@
       "formats": [
         "mp4"
       ],
-      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/anizium.png",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/anizium.png",
       "contentLanguage": [
         "tr",
         "ja"
@@ -189,8 +269,8 @@
     {
       "id": "anizm",
       "name": "Anizm",
-      "description": "AnizmPlayer (FirePlayer HLS), OK.ru ve Sibnet üzerinden Türkçe anime akışları.",
-      "version": "1.8.36",
+      "description": "Anizm (anizm.net) V3 AnizmPlayer, OK.ru ve Sibnet Türkçe altyazılı anime arşivi.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "tv",
@@ -203,7 +283,7 @@
         "mp4",
         "hls"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=anizm.net&sz=128",
+      "logo": "https://cdn.anizm.net/images/logo_128x128.png",
       "contentLanguage": [
         "tr"
       ],
@@ -229,12 +309,12 @@
     },
     {
       "author": "falsisdev",
-      "version": "1.8.36",
+      "version": "1.8.45",
       "enabled": true,
       "supportsExternalPlayer": true,
       "id": "anthology_diziler",
-      "name": "Anthology Dizi",
-      "description": "NOW / Show TV / KanalD / Star TV / ATV / TRT1 resmi yayın arşivlerinden dinamik bölüm akışları — TMDB eşleştirmeli, sabit harita yok.",
+      "name": "Anthology Diziler (Ulusal Ağlar)",
+      "description": "NOW TV, Show TV, Kanal D, Star TV, ATV, TV2 ve TRT 1 resmi ağlarından yerli dizi bölümleri (1080p HLS/MP4).",
       "supportedTypes": [
         "movie",
         "tv"
@@ -244,7 +324,7 @@
         "hls",
         "m3u8"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=nowtv.com.tr&sz=128",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/logo_1_transparent.png",
       "catalogs": [
         {
           "id": "anthology_diziler",
@@ -262,10 +342,37 @@
       ]
     },
     {
+      "id": "anthology_plus",
+      "name": "Anthology+",
+      "description": "TMDB kimliğiyle tam eşleşen birleşik Film, Dizi ve Anime akış motoru (Vixolity, HDFilmDelisi, SinemaCX, AnimeciX, SeiCode, SonAnime).",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "series",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/falsisdev/anthology/main/providers/anthology_plus.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/logo_1_transparent.png",
+      "contentLanguage": [
+        "tr",
+        "en",
+        "ja"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "asyaanimeleri",
       "name": "AsyaAnimeleri",
-      "description": "Anime ve donghua arşivi — Sibnet, Ok.ru, Mail.ru ve Rumble üzerinden 1080p doğrudan MP4 ve HLS akışları.",
-      "version": "1.8.36",
+      "description": "AsyaAnimeleri (asyaanimeleri.top) Sibnet, OK.ru, Mail.ru, Rumble ve VidMoly Türkçe altyazılı anime arşivi.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "tv",
@@ -303,6 +410,146 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "asyadizi",
+      "name": "Asyadizi",
+      "description": "asyadizi Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/asyadizi.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "asyadizileriizle",
+      "name": "Asyadizileriizle",
+      "description": "asyadizileriizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/asyadizileriizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "asyafanatikleri",
+      "name": "Asyafanatikleri",
+      "description": "asyafanatikleri Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/asyafanatikleri.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "asyafilmizle",
+      "name": "Asyafilmizle",
+      "description": "asyafilmizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/asyafilmizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "asyamax",
+      "name": "Asyamax",
+      "description": "asyamax Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/asyamax.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "asyawatch",
+      "name": "Asyawatch",
+      "description": "asyawatch Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/asyawatch.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "atv",
+      "name": "Atv",
+      "description": "atv Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/atv.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "belgeselx",
       "name": "BelgeselX",
       "description": "BelgeselX Türkçe belgesel dizileri; ok.ru ve CDN MP4 kaynakları.",
@@ -317,6 +564,86 @@
         "tr"
       ],
       "formats": [
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "bicaps",
+      "name": "Bicaps",
+      "description": "bicaps Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/bicaps.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "birasyadizi",
+      "name": "Birasyadizi",
+      "description": "birasyadizi Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/birasyadizi.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "buzfilmizle3",
+      "name": "Buzfilmizle3",
+      "description": "buzfilmizle3 Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/buzfilmizle3.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "canlidizi",
+      "name": "Canlidizi",
+      "description": "canlidizi Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/canlidizi.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
         "mp4"
       ],
       "enabled": true
@@ -368,6 +695,26 @@
       ]
     },
     {
+      "id": "cizgisite",
+      "name": "Cizgisite",
+      "description": "cizgisite Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/cizgisite.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "cizgivedizi",
       "name": "ÇizgiVeDizi",
       "description": "Türkçe çizgi film, animasyon dizi ve filmler. cizgivedizi.com üzerinden Sibnet/MailRu/MP4Upload stream sağlar.",
@@ -393,8 +740,8 @@
     {
       "id": "ddizi",
       "name": "DDizi",
-      "description": "Yerli dizi arşivi, güncel bölümler kataloğu ve doğrudan Ciner/Yandex CDN MP4/HLS akışları.",
-      "version": "1.8.36",
+      "description": "DDizi (ddizi.tel) yerli dizi arşivi; Ciner/Yandex CDN, Dailymotion ve YouTube resmi bölüm akışları.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -407,7 +754,7 @@
         "hls",
         "m3u8"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=ddizi.im&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=ddizi.tel&sz=128",
       "catalogs": [
         {
           "type": "tv",
@@ -434,8 +781,8 @@
     {
       "id": "ddizibox",
       "name": "DDiziBox",
-      "description": "DDiziBox dizi ve film arşivi — Pilavyer üzerinden 1080p FHD doğrudan adaptif HLS master akışları ve Türkçe altyazı desteği.",
-      "version": "1.8.36",
+      "description": "DDiziBox (ddizibox.com) yerli/yabancı dizi, film ve anime arşivi; Pilavyer 1080p HLS ve Türkçe altyazılar.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -448,7 +795,7 @@
         "hls",
         "m3u8"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=ddizibox.com&sz=128",
+      "logo": "https://ddizibox.click/apple-touch-icon.png",
       "contentLanguage": [
         "tr",
         "en"
@@ -483,17 +830,6 @@
           ]
         },
         {
-          "type": "tv",
-          "id": "anthology_ddizibox_diziler",
-          "name": "DDiziBox — Diziler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": true
-            }
-          ]
-        },
-        {
           "type": "series",
           "id": "anthology_ddizibox_animeler",
           "name": "DDiziBox — Animeler",
@@ -507,10 +843,90 @@
       ]
     },
     {
+      "id": "ddizimag",
+      "name": "Ddizimag",
+      "description": "ddizimag Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/ddizimag.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "diziabi",
+      "name": "Diziabi",
+      "description": "diziabi Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/diziabi.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "diziasia",
+      "name": "Diziasia",
+      "description": "diziasia Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/diziasia.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "dizibaba",
+      "name": "Dizibaba",
+      "description": "dizibaba Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizibaba.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "dizibak",
       "name": "DiziBak",
-      "description": "Yabancı dizi arşivi, güncel bölümler kataloğu ve doğrudan d1iz-b0ok.xyz 1080p HLS master akışları.",
-      "version": "1.8.36",
+      "description": "DiziBak (dizibak.net) canlı AJAX arama ve Dean Edwards çözücülü yabancı dizi 1080p HLS arşivi.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -523,7 +939,7 @@
         "hls",
         "m3u8"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=dizibak.net&sz=128",
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/logo_1_transparent.png",
       "catalogs": [
         {
           "type": "tv",
@@ -572,6 +988,26 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "dizibol",
+      "name": "Dizibol",
+      "description": "dizibol Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizibol.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "dizibox",
       "name": "Dizibox",
       "description": "Dizibox dizi kaynaklari (king.php -> sheila HLS).",
@@ -593,8 +1029,8 @@
     {
       "id": "diziboxizle",
       "name": "DiziBoxİzle",
-      "description": "Güncel yabancı dizi arşivi — VidMoly ve Ok.ru üzerinden 1080p doğrudan HLS ve MP4 akışları.",
-      "version": "1.8.36",
+      "description": "DiziBoxİzle (diziboxizle.com) yabancı dizi arşivi; VidMoly 1080p HLS ve Ok.ru akışları.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -632,6 +1068,66 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "dizican",
+      "name": "Dizican",
+      "description": "dizican Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizican.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "dizicehennemi",
+      "name": "Dizicehennemi",
+      "description": "dizicehennemi Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizicehennemi.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "dizidad",
+      "name": "Dizidad",
+      "description": "dizidad Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizidad.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "dizifilm",
       "name": "Dizifilm",
       "description": "Türkçe dublaj/altyazılı film ve dizi kaynağı — dizifilmizle.to",
@@ -656,6 +1152,66 @@
       "hasSettings": true
     },
     {
+      "id": "dizifilmizle",
+      "name": "Dizifilmizle",
+      "description": "dizifilmizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizifilmizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "dizifon",
+      "name": "Dizifon",
+      "description": "dizifon Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizifon.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "dizigecesi",
+      "name": "Dizigecesi",
+      "description": "dizigecesi Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizigecesi.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "csnuvio-dizigom",
       "name": "DiziGom",
       "description": "DiziGom Türkçe dizi ve film kaynakları",
@@ -674,6 +1230,26 @@
       "contentLanguage": [
         "tr"
       ]
+    },
+    {
+      "id": "diziizle",
+      "name": "Diziizle",
+      "description": "diziizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/diziizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
     },
     {
       "id": "csnuvio-dizikorea",
@@ -711,6 +1287,46 @@
       ],
       "formats": [
         "m3u8"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "dizikutusu",
+      "name": "Dizikutusu",
+      "description": "dizikutusu Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizikutusu.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "dizilab",
+      "name": "Dizilab",
+      "description": "dizilab Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizilab.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
       ],
       "enabled": true
     },
@@ -775,10 +1391,30 @@
       ]
     },
     {
+      "id": "dizimanya",
+      "name": "Dizimanya",
+      "description": "dizimanya Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizimanya.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "dizimom",
       "name": "DiziMom",
-      "description": "Popüler yabancı diziler arşivi, güncel bölümler kataloğu ve doğrudan 1080p Fire HLS master akışları.",
-      "version": "1.8.36",
+      "description": "DiziMom (ddizimom.net) ve Pilavyer Player üzerinden yabancı dizi ve film 1080p HLS akışları.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -790,7 +1426,7 @@
         "hls",
         "m3u8"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=dizimom.diy&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=ddizimom.icu&sz=128",
       "catalogs": [
         {
           "type": "tv",
@@ -837,8 +1473,8 @@
     {
       "id": "dizipod",
       "name": "DiziPod",
-      "description": "Popüler yabancı ve yerli dizi/film arşivi — Doğrudan HLS master akışları ve Türkçe altyazı desteği.",
-      "version": "1.8.36",
+      "description": "DiziPod (dizipod.com ve player.dizipod.com) üzerinden yabancı dizi ve filmler için doğrudan 1080p HLS akışları.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "tv",
@@ -869,10 +1505,90 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "dizirella",
+      "name": "Dizirella",
+      "description": "dizirella Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizirella.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "diziroll",
+      "name": "Diziroll",
+      "description": "diziroll Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/diziroll.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "dizisol",
+      "name": "Dizisol",
+      "description": "dizisol Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizisol.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "dizist",
+      "name": "Dizist",
+      "description": "dizist Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizist.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "diziwatch",
       "name": "DiziWatch",
-      "description": "diziwatch.ac arşivi üzerinden güncel anime ve yabancı dizi akışları sunar.",
-      "version": "1.8.36",
+      "description": "DiziWatch (diziwatch.org) yabancı dizi ve anime arşivi; AnizmPlayer 1080p HLS, Ok.ru MP4 ve Sibnet akışları.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -887,7 +1603,7 @@
         "mp4",
         "m3u8"
       ],
-      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/logo_1_transparent.png",
+      "logo": "https://www.google.com/s2/favicons?domain=diziwatch.org&sz=128",
       "contentLanguage": [
         "tr"
       ],
@@ -922,8 +1638,8 @@
     {
       "id": "diziyou",
       "name": "DiziYou",
-      "description": "DiziYou doğrudan depolama akışları ve Türkçe altyazı desteği.",
-      "version": "1.8.36",
+      "description": "DiziYou (diziyou.one) üzerinden doğrudan storage HLS master akışları ve Türkçe VTT altyazıları.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -935,7 +1651,7 @@
         "hls",
         "m3u8"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=diziyou.one&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=diziyou.net&sz=128",
       "contentLanguage": [
         "tr"
       ],
@@ -961,6 +1677,66 @@
       "enabled": true
     },
     {
+      "id": "dramadizilerim",
+      "name": "Dramadizilerim",
+      "description": "dramadizilerim Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dramadizilerim.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "dramadunyam",
+      "name": "Dramadunyam",
+      "description": "dramadunyam Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dramadunyam.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "dramavakti",
+      "name": "Dramavakti",
+      "description": "dramavakti Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dramavakti.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "filmekseni",
       "name": "Film Ekseni",
       "description": "Türkçe film ve diziler - filmekseni.cc",
@@ -980,6 +1756,186 @@
       "contentLanguage": [
         "tr"
       ]
+    },
+    {
+      "id": "filmburada",
+      "name": "Filmburada",
+      "description": "filmburada Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmburada.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "filmcibaba",
+      "name": "Filmcibaba",
+      "description": "filmcibaba Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmcibaba.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "filmdozu",
+      "name": "Filmdozu",
+      "description": "filmdozu Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmdozu.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "filmgecesi",
+      "name": "Filmgecesi",
+      "description": "filmgecesi Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmgecesi.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "filmifullizle",
+      "name": "Filmifullizle",
+      "description": "filmifullizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmifullizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "filmizle",
+      "name": "Filmizle",
+      "description": "filmizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "filmizlech",
+      "name": "Filmizlech",
+      "description": "filmizlech Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmizlech.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "filmizlehell",
+      "name": "Filmizlehell",
+      "description": "filmizlehell Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmizlehell.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "filmizyon",
+      "name": "Filmizyon",
+      "description": "filmizyon Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmizyon.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
     },
     {
       "id": "csnuvio-filmkovasi",
@@ -1002,6 +1958,26 @@
       ]
     },
     {
+      "id": "filmkovasi",
+      "name": "Filmkovasi",
+      "description": "filmkovasi Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmkovasi.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "csnuvio-filmmakinesi",
       "name": "FilmMakinesi",
       "description": "FilmMakinesi Türkçe film ve dizi kaynakları",
@@ -1022,10 +1998,30 @@
       ]
     },
     {
+      "id": "filmmirasim",
+      "name": "Filmmirasim",
+      "description": "filmmirasim Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmmirasim.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "filmmodu",
       "name": "FilmModu",
-      "description": "Türkçe dublaj ve altyazılı 4K/1080p full HD film akışları (ImgsAPI).",
-      "version": "1.8.36",
+      "description": "FilmModu (filmmodu.one ve filmmodu.live/Pilavyer yedekli) canlı segment doğrulamalı 1080p film akışları.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -1037,7 +2033,7 @@
         "hls",
         "m3u8"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=filmmodu.one&sz=128",
+      "logo": "https://www.filmmodu.one/icon/192x192.png",
       "contentLanguage": [
         "tr"
       ],
@@ -1107,8 +2103,8 @@
     {
       "id": "hdfilmcehennemi",
       "name": "HDFilmCehennemi",
-      "description": "Binlerce HD film - Türkçe dublaj & altyazı, 1080p CloseLoad adaptif HLS akışları.",
-      "version": "1.8.36",
+      "description": "HDFilmCehennemi (hdfilmcehennemi.nl) 1080p CloseLoad Çift Ses (TR Dublaj / Orijinal) ve Türkçe altyazılı film arşivi.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -1120,7 +2116,7 @@
         "hls",
         "m3u8"
       ],
-      "logo": "https://raw.githubusercontent.com/falsisdev/anthology/main/assets/logo_1_transparent.png",
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmcehennemi.land&sz=128",
       "contentLanguage": [
         "tr",
         "en"
@@ -1146,10 +2142,30 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "hdfilmcehennemi2",
+      "name": "Hdfilmcehennemi2",
+      "description": "hdfilmcehennemi2 Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/hdfilmcehennemi2.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "hdfilmdelisi",
       "name": "HDFilmDelisi",
-      "description": "HDFilmDelisi JSON API arşivi üzerinden VidMody 1080p HLS akışları.",
-      "version": "1.8.36",
+      "description": "HDFilmDelisi film ve dizi arşivi; Vixolity Çift Ses / TR Dublaj & Altyazı 1080p HLS akışları.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -1161,7 +2177,7 @@
         "hls",
         "m3u8"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=hdfilmdelisi.one&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilmdelisi1.com&sz=128",
       "catalogs": [
         {
           "type": "movie",
@@ -1186,10 +2202,30 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "hdfilmdiziizle",
+      "name": "Hdfilmdiziizle",
+      "description": "hdfilmdiziizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/hdfilmdiziizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "hdfilmizle",
-      "name": "HDFilmIzle",
-      "description": "HDFilmIzle (Ink/Vip) arşivi üzerinden FastPlay 1080p HLS master akışları ve TR/EN altyazılar.",
-      "version": "1.8.36",
+      "name": "HDFilmİzle",
+      "description": "HDFilmİzle (hdfilmizle.vip / .ink) Vidrame, Vidmoxy ve FastPlay 1080p HLS film arşivi.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -1226,6 +2262,46 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "hdfilmizlebest",
+      "name": "Hdfilmizlebest",
+      "description": "hdfilmizlebest Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/hdfilmizlebest.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "hdkore",
+      "name": "Hdkore",
+      "description": "hdkore Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/hdkore.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "csnuvio-hintfilmizle",
       "name": "HintFilmİzle",
       "description": "HintFilmİzle Hint ve yabancı film kaynakları",
@@ -1244,6 +2320,46 @@
       "contentLanguage": [
         "tr"
       ]
+    },
+    {
+      "id": "izle7",
+      "name": "Izle7",
+      "description": "izle7 Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/izle7.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "izlefilm",
+      "name": "Izlefilm",
+      "description": "izlefilm Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/izlefilm.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
     },
     {
       "id": "inattvdizi",
@@ -1303,10 +2419,70 @@
       ]
     },
     {
+      "id": "kanald",
+      "name": "Kanald",
+      "description": "kanald Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/kanald.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "koreanturk",
+      "name": "Koreanturk",
+      "description": "koreanturk Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/koreanturk.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "kralfilmizle",
+      "name": "Kralfilmizle",
+      "description": "kralfilmizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/kralfilmizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "kultfilmler",
       "name": "KultFilmler",
-      "description": "KultFilmler arşivi üzerinden VidMoly/Vidpapi HLS akışları.",
-      "version": "1.8.36",
+      "description": "KultFilmler (kultfilmler.net) klasik film ve dizi arşivi; VidMoly / Vidpapi 1080p HLS akışları.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -1345,8 +2521,8 @@
     {
       "id": "liderfilmizle",
       "name": "LiderFilm",
-      "description": "LiderFilm.vip - Yerli & yabancı film ve dizi arşivi, 1080p doğrudan HLS akışları.",
-      "version": "1.8.36",
+      "description": "LiderFilm (liderfilmizle.vip) yerli & yabancı film ve dizi arşivi; 1080p HLS ve WebVTT altyazıları.",
+      "version": "1.8.45",
       "author": "metemel",
       "supportedTypes": [
         "movie",
@@ -1395,6 +2571,106 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "lovefilm",
+      "name": "Lovefilm",
+      "description": "lovefilm Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/lovefilm.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "minidiziizle",
+      "name": "Minidiziizle",
+      "description": "minidiziizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/minidiziizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "minikacocuk",
+      "name": "Minikacocuk",
+      "description": "minikacocuk Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/minikacocuk.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "minikago",
+      "name": "Minikago",
+      "description": "minikago Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/minikago.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "netfilmizle",
+      "name": "Netfilmizle",
+      "description": "netfilmizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/netfilmizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "netmirror",
       "name": "NetMirror",
       "description": "Streaming links from netmirror. Automatically disabled on iOS due to compatibility issues.",
@@ -1418,6 +2694,106 @@
         "m3u8",
         "mp4"
       ]
+    },
+    {
+      "id": "nowtv",
+      "name": "Nowtv",
+      "description": "nowtv Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/nowtv.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "onepacetr",
+      "name": "Onepacetr",
+      "description": "onepacetr Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/onepacetr.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "onlinedizi",
+      "name": "Onlinedizi",
+      "description": "onlinedizi Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/onlinedizi.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "onlinefilmizle",
+      "name": "Onlinefilmizle",
+      "description": "onlinefilmizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/onlinefilmizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "p720pizle",
+      "name": "P720pizle",
+      "description": "p720pizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/p720pizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
     },
     {
       "id": "patron-setfilm",
@@ -1446,12 +2822,12 @@
     },
     {
       "author": "falsisdev",
-      "version": "1.8.36",
+      "version": "1.8.45",
       "enabled": true,
       "supportsExternalPlayer": true,
       "id": "puhutv",
       "name": "PuhuTV",
-      "description": "puhutv.com arşivi — DYG video_info üzerinden mncdn 1080p HLS ve Türkçe altyazı.",
+      "description": "PuhuTV (puhutv.com) ve Doğuş DYG resmi API üzerinden yerli diziler ve filmler için 1080p HLS/MP4 akışları.",
       "supportedTypes": [
         "tv",
         "movie"
@@ -1519,10 +2895,30 @@
       "enabled": true
     },
     {
+      "id": "roketdizi",
+      "name": "Roketdizi",
+      "description": "roketdizi Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/roketdizi.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "seicode",
       "name": "SeiCode",
-      "description": "SeiCode anime platformu — TauVideo, Ok.ru, Sibnet, VidMoly ve MP4Upload üzerinden 1080p doğrudan MP4 ve HLS akışları.",
-      "version": "1.8.36",
+      "description": "SeiCode (seicode.net / next.seicode.net) TauVideo, OK.ru, Sibnet, VidMoly ve MP4Upload Türkçe altyazılı anime arşivi.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "tv",
@@ -1582,9 +2978,9 @@
     },
     {
       "id": "setfilmizle",
-      "name": "SetFilmIzle",
-      "description": "SetFilmIzle arşivi üzerinden FastPlay 1080p HLS master akışları ve TR/EN altyazılar (film + dizi).",
-      "version": "1.8.36",
+      "name": "SetFilmİzle",
+      "description": "SetFilmİzle (setfilmizle.ltd) 1080p FastPlay HLS film ve yabancı dizi arşivi.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -1652,10 +3048,50 @@
       ]
     },
     {
+      "id": "shortizle",
+      "name": "Shortizle",
+      "description": "shortizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/shortizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "showtv",
+      "name": "Showtv",
+      "description": "showtv Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/showtv.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "sinemacx",
       "name": "SinemaCX",
-      "description": "Sinema.gg arşivi üzerinden doğrudan 1080p Filmizle HLS master akışları.",
-      "version": "1.8.36",
+      "description": "Sinemacc.com (SinemaCX) ve Vixolity HLS destekli 1080p Türkçe film arşivi.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -1667,11 +3103,51 @@
         "hls",
         "m3u8"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=sinema.gg&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=sinemacc.com&sz=128",
       "contentLanguage": [
         "tr"
       ],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "sinemaizle",
+      "name": "Sinemaizle",
+      "description": "sinemaizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/sinemaizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sinemakolik",
+      "name": "Sinemakolik",
+      "description": "sinemakolik Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/sinemakolik.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
     },
     {
       "id": "csnuvio-sinematv",
@@ -1694,9 +3170,29 @@
       ]
     },
     {
+      "id": "sinemetrik",
+      "name": "Sinemetrik",
+      "description": "sinemetrik Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/sinemetrik.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "sinewix",
       "name": "SineWix",
-      "description": "5000+ HD film, dizi ve anime - Türkçe dublaj & altyazı, 1080p çift ses direct MKV.",
+      "description": "SineWix film/dizi.",
       "version": "1.8.36",
       "author": "falsisdev",
       "supportedTypes": [
@@ -1704,51 +3200,42 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/falsisdev/anthology/main/providers/sinewix.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "mkv"
-      ],
-      "logo": "https://play-lh.googleusercontent.com/brwGNmr7IjA_MKk_TTPs0va10hdKE_bD_a1lnKoiMuCayW98EHpRv55edA6aEoJlmwfX=w240-h480",
+      "logo": "https://sinewix.com/favicon.ico",
       "contentLanguage": [
         "tr"
       ],
-      "catalogs": [
-        {
-          "type": "movie",
-          "id": "anthology_sinewix_movies",
-          "name": "SineWix — Popüler Filmler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        },
-        {
-          "type": "tv",
-          "id": "anthology_sinewix_series",
-          "name": "SineWix — Popüler Diziler",
-          "extra": [
-            {
-              "name": "search",
-              "isRequired": false
-            }
-          ]
-        }
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
       ],
-      "resources": [
-        "catalog",
-        "meta",
-        "stream"
+      "enabled": true
+    },
+    {
+      "id": "sinezy",
+      "name": "Sinezy",
+      "description": "sinezy Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
       ],
-      "supportsExternalPlayer": true
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/sinezy.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
     },
     {
       "id": "sonanime",
       "name": "SonAnime",
-      "description": "SonAnime Türkçe anime arşivi — Doğrudan Backblaze B2 ve Cloudflare CDN üzerinden 1080p, 720p ve 480p Türkçe altyazılı MP4 akışları.",
-      "version": "1.8.36",
+      "description": "SonAnime (sonanime.com) üzerinden Türkçe altyazılı doğrudan 1080p-360p MP4 anime arşivi.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "tv",
@@ -1782,6 +3269,26 @@
         "stream"
       ],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "startv",
+      "name": "Startv",
+      "description": "startv Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/startv.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
     },
     {
       "id": "csnuvio-tavsiyefilmizle",
@@ -1823,13 +3330,33 @@
       "enabled": true
     },
     {
+      "id": "toruko",
+      "name": "Toruko",
+      "description": "toruko Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/toruko.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "author": "falsisdev",
-      "version": "1.8.36",
+      "version": "1.8.45",
       "enabled": true,
       "supportsExternalPlayer": true,
       "id": "trdiziizle",
-      "name": "TR Dizi İzle",
-      "description": "trdiziizle.xyz yerli dizi arşivi (Cloudflare koruması varsa boş döner).",
+      "name": "TrDiziİzle",
+      "description": "TrDiziİzle (trdiziizle.tv/tr2) WordPress dizi arşivi ve YouTube resmi tam bölüm yedekli 1080p akışlar.",
       "supportedTypes": [
         "movie",
         "tv"
@@ -1839,7 +3366,7 @@
         "hls",
         "m3u8"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=trdiziizle.xyz&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=trdiziizle.tv&sz=128",
       "catalogs": [
         {
           "id": "anthology_trdiziizle",
@@ -1857,10 +3384,130 @@
       ]
     },
     {
+      "id": "trt1",
+      "name": "Trt1",
+      "description": "trt1 Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/trt1.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "turkanimetv",
+      "name": "Turkanimetv",
+      "description": "turkanimetv Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/turkanimetv.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "turkcecizgi",
+      "name": "Turkcecizgi",
+      "description": "turkcecizgi Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/turkcecizgi.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "turkcedizi",
+      "name": "Turkcedizi",
+      "description": "turkcedizi Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/turkcedizi.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tv2",
+      "name": "Tv2",
+      "description": "tv2 Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/tv2.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tv8",
+      "name": "Tv8",
+      "description": "tv8 Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/tv8.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "tvdiziler",
       "name": "TvDiziler",
-      "description": "TvDiziler.tv yerli dizi arşivi üzerinden 1080p HLS (Twitter Amplify), doğrudan MP4 (Ciner/CDN) ve YouTube akışları.",
-      "version": "1.8.36",
+      "description": "TvDiziler (tvdiziler.tv) ve YouTube resmi bölüm yedekli yerli TV dizileri arşivi.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -1873,7 +3520,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=tvdiziler.tv&sz=128",
+      "logo": "https://tvdiziler.tv/assets/v1/img/favicon.png",
       "contentLanguage": [
         "tr"
       ],
@@ -1898,9 +3545,49 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "ultrafilmizle",
+      "name": "Ultrafilmizle",
+      "description": "ultrafilmizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/ultrafilmizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "venusfilmizle",
+      "name": "Venusfilmizle",
+      "description": "venusfilmizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/venusfilmizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "vidlink",
       "name": "Vidlink",
-      "description": "TMDB entegrasyonlu global film ve dizi akış sağlayıcısı (4K/1080p direct MP4).",
+      "description": "Vidlink global kaynak.",
       "version": "1.8.36",
       "author": "falsisdev",
       "supportedTypes": [
@@ -1908,22 +3595,20 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/falsisdev/anthology/main/providers/vidlink.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://vidlink.pro/favicon.ico",
       "contentLanguage": [
         "en",
         "tr"
       ],
-      "supportsExternalPlayer": true
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "enabled": true
     },
     {
       "id": "vidmody",
       "name": "Vidmody",
-      "description": "Doğrudan çoklu dil ve altyazı destekli HLS film ve dizi akış sağlayıcısı (1080p).",
+      "description": "Vidmody çoklu ses.",
       "version": "1.8.36",
       "author": "falsisdev",
       "supportedTypes": [
@@ -1931,17 +3616,14 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/falsisdev/anthology/main/providers/vidmody.js",
-      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "tr"
+      ],
       "formats": [
-        "hls",
         "m3u8"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=vidmody.com&sz=128",
-      "contentLanguage": [
-        "tr",
-        "en"
-      ],
-      "supportsExternalPlayer": true
+      "enabled": true
     },
     {
       "id": "csnuvio-watch2movies",
@@ -1984,10 +3666,50 @@
       "enabled": true
     },
     {
+      "id": "webfilmizle",
+      "name": "Webfilmizle",
+      "description": "webfilmizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/webfilmizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "weboo",
+      "name": "Weboo",
+      "description": "weboo Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/weboo.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
       "id": "webteizle",
       "name": "Webteİzle",
-      "description": "Webteİzle arşivi üzerinden Türkçe Dublaj ve Altyazılı VidMoly 1080p master HLS akışları.",
-      "version": "1.8.36",
+      "description": "Webteİzle film arşivi; Türkçe Dublaj ve Altyazılı VidMoly / Ok.ru / Sibnet 1080p akışları.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -2008,8 +3730,8 @@
     {
       "id": "yabancidizi",
       "name": "YabancıDizi",
-      "description": "YabancıDizi arşivi üzerinden Türkçe Dublaj ve Altyazılı VidMoly 1080p master HLS akışları.",
-      "version": "1.8.36",
+      "description": "YabancıDizi (yabancidizi.news) üzerinden VidMoly Türkçe Dublaj ve Altyazılı 1080p HLS yabancı dizi arşivi.",
+      "version": "1.8.45",
       "author": "falsisdev",
       "supportedTypes": [
         "movie",
@@ -2027,6 +3749,26 @@
         "en"
       ],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "yerlidiziler",
+      "name": "Yerlidiziler",
+      "description": "yerlidiziler Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/yerlidiziler.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
     },
     {
       "id": "yesilcamtv",
@@ -2051,8 +3793,8 @@
     {
       "id": "youtube_dizifilm",
       "name": "YouTube Dizi & Film",
-      "description": "YouTube resmi yapımcı kanalları, yerli dizi ve Yeşilçam film arşivleri, 1080p resmi akışlar.",
-      "version": "1.8.36",
+      "description": "Resmi YouTube yapımcı ve TV kanalları üzerinden yerli dizilerin tam bölümleri ve klasik Türk filmleri (1080p HLS/MP4).",
+      "version": "1.8.45",
       "author": "metemel",
       "supportedTypes": [
         "movie",
@@ -2066,7 +3808,7 @@
         "m3u8",
         "mp4"
       ],
-      "logo": "https://www.youtube.com/s/desktop/f4ff17dc/img/favicon_144x144.png",
+      "logo": "https://www.google.com/s2/favicons?domain=youtube.com&sz=128",
       "contentLanguage": [
         "tr"
       ],
@@ -2100,6 +3842,66 @@
         "stream"
       ],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "youtubedizifilm",
+      "name": "Youtubedizifilm",
+      "description": "youtubedizifilm Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/youtubedizifilm.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "zdizi",
+      "name": "Zdizi",
+      "description": "zdizi Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/zdizi.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "zipfilmizle",
+      "name": "Zipfilmizle",
+      "description": "zipfilmizle Nuvio sağlayıcısı (bigbullapp-cs).",
+      "version": "1.0.0",
+      "author": "F0Rextasy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/zipfilmizle.js",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "enabled": true
     }
   ]
 }

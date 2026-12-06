@@ -32,8 +32,8 @@ https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/manifest.json
 
 | | |
 |---|---|
-| Nuvio sağlayıcısı | **72** |
-| Kaynak depo | 6 |
+| Nuvio JS sağlayıcısı | **164** |
+| Kaynak depo | 7 |
 | Platform | Nuvio Mobile, Nuvio TV, Android TV (tam sürüm) |
 | Dil | Türkçe ağırlıklı |
 | Format | HLS / M3U8 / MP4 / MKV |
@@ -44,11 +44,11 @@ Sağlayıcıların tam listesi: **[PROVIDERS.md](PROVIDERS.md)**
 
 | Depo | Seçilen | Lisans |
 |---|---:|---|
-| [falsisdev/anthology](https://github.com/falsisdev/anthology) | 34 | GPL-3.0 |
+| [falsisdev/anthology](https://github.com/falsisdev/anthology) | 35 | GPL-3.0 |
 | [csprofesor/csnuvio](https://github.com/csprofesor/csnuvio) | 15 | belirtilmemiş |
 | [mooncrown04/nuviotr](https://github.com/mooncrown04/nuviotr) | 4 | belirtilmemiş |
 | [fmustafayaman/turkish-nuvio](https://github.com/fmustafayaman/turkish-nuvio) | 3 | GPL-3.0 |
-| [F0Rextasy/bigbullapp-cs](https://github.com/F0Rextasy/bigbullapp-cs) | 10 | MIT |
+| [F0Rextasy/bigbullapp-cs](https://github.com/F0Rextasy/bigbullapp-cs) | 101 | MIT |
 | [Wekmed/nuvio](https://github.com/Wekmed/nuvio) | 6 | belirtilmemiş |
 
 Bu depo sağlayıcı kodlarını kopyalamaz; `manifest.json` her sağlayıcıyı kendi
@@ -82,20 +82,25 @@ https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/plugins.json
 
 CloudStream: **Eklentiler → Depo ekle** yoluna bu adresi yapıştır.
 
-## Neden 137 değil 72 sağlayıcı?
+## En fazla kaynak için (önerilen)
+
+- **Nuvio Mobile (Android/iOS):** `manifest.json` ekle (164 JS sağlayıcı). Mobile yalnızca bunu çalıştırır.
+- **Nuvio TV / Android TV tam sürüm:** **ikisini de ekle**. `manifest.json` + `plugins.json`. Böylece JS sağlayıcılar + 137 CloudStream `.cs3` uzantısı birlikte çalışır.
+
+## Neden 137 değil 164 sağlayıcı?
 
 `plugins.json` içindeki 137 kayıt derlenmiş CloudStream uzantısıdır (`.cs3`).
 Nuvio Mobile yalnızca JavaScript sağlayıcı çalıştırdığı için bu dosyalar orada
-kullanılamaz. Bu depodaki `manifest.json`, aynı Türkçe siteler için mevcut ve
-doğrulanmış Nuvio JavaScript portlarını bir araya getirir. JavaScript portu
-bulunmayan CloudStream uzantıları yalnızca CS3 destekli istemcilerde kalır.
+kullanılamaz. Bu depodaki `manifest.json`, Türkçe siteler için mevcut/portlanmış
+Nuvio JavaScript sağlayıcılarını bir araya getirir (CloudStream Kotlin
+kaynaklarının JS karşılıkları dahil). JavaScript portu bulunmayan CloudStream
+uzantıları yalnızca CS3 destekli istemcilerde (`plugins.json`) kalır.
 
-Eklenen yeni CloudStream kaynakları (Kekik, Nik, Sinetech, Bushido, BlackHope,
-CS Kraptor) için karşılığı bulunan sitelerin tümüne Nuvio JS portu eklendi:
-`BelgeselX`, `DiziBox`, `İnatTV`, `RecTV`, `TLC Türkiye`, `WebdramaTurkey2`,
-`YesilCamTv`, `DMAX`, `Dizikorea3`, `FilmEkseni`, `SetFilm`, `Diziyo`, `CizgiMax`,
-`ÇizgiVeDizi`, `DiziLife`. Yeni provider'lar gerçek `getStreams` çağrısıyla
-test edilmiştir (`npm run test`).
+Yeni CloudStream kaynakları (Kekik, Nik, Sinetech, Bushido, BlackHope, CS
+Kraptor) için eşleşen sitelerin JS portları eklendi: BelgeselX, DiziBox, İnatTV,
+RecTV, TLC Türkiye, WebdramaTurkey2, YesilCamTv, DMAX, Dizikorea3, FilmEkseni,
+SetFilm, Diziyo, DiziLife, CizgiMax, ÇizgiVeDizi, FullHDFilmizlesene; ayrıca
+bigbullapp-cs deposundaki Türkçe Nuvio scraper havuzu topluca dahil edildi.
 
 Canlı TV / kanal kataloğu sağlayıcıları, her dizi aramasında çalışıp gecikme
 yaratmaması için akış manifestine alınmamıştır. Canlı kanallar için Anthology

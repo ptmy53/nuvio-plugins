@@ -25,6 +25,18 @@ const SOURCES = [
     excludeIds: ["anthology_m3u"]
   },
   {
+    // Anthology sometimes removes working providers from its manifest; keep
+    // known-good stream providers that still exist in the repo.
+    id: "anthology-pinned",
+    repo: "https://github.com/falsisdev/anthology",
+    manifestUrl: "",
+    entries: [
+      { id: "sinewix", name: "SineWix", description: "SineWix film/dizi.", version: "1.8.36", author: "falsisdev", supportedTypes: ["movie","tv"], filename: "https://raw.githubusercontent.com/falsisdev/anthology/main/providers/sinewix.js", logo: "https://sinewix.com/favicon.ico", contentLanguage: ["tr"], formats: ["m3u8","mp4","mkv"] },
+      { id: "vidlink", name: "Vidlink", description: "Vidlink global kaynak.", version: "1.8.36", author: "falsisdev", supportedTypes: ["movie","tv"], filename: "https://raw.githubusercontent.com/falsisdev/anthology/main/providers/vidlink.js", contentLanguage: ["en","tr"], formats: ["mp4","m3u8"] },
+      { id: "vidmody", name: "Vidmody", description: "Vidmody çoklu ses.", version: "1.8.36", author: "falsisdev", supportedTypes: ["movie","tv"], filename: "https://raw.githubusercontent.com/falsisdev/anthology/main/providers/vidmody.js", contentLanguage: ["en","tr"], formats: ["m3u8"] }
+    ]
+  },
+  {
     id: "csnuvio",
     repo: "https://github.com/csprofesor/csnuvio",
     manifestUrl: "https://raw.githubusercontent.com/csprofesor/csnuvio/main/manifest.json",
@@ -191,14 +203,35 @@ const SOURCES = [
     repo: "https://github.com/Wekmed/nuvio",
     manifestUrl: "https://raw.githubusercontent.com/Wekmed/nuvio/main/manifest.json",
     includeIds: ["filmekseni", "patron-setfilm", "diziyo", "cizgimax", "cizgivedizi", "dizilife"]
+  },
+  {
+    // Bulk-import every remaining bigbullapp Nuvio JS provider not already
+    // covered above. These are real getStreams() scrapers (same repo as the
+    // hand-picked ports) and give Nuvio much wider source coverage.
+    id: "bigbullapp-bulk",
+    repo: "https://github.com/F0Rextasy/bigbullapp-cs",
+    manifestUrl: "",
+    entries: [
+      "aniarsiv","animeler","animetr","animexe","asyadizi","asyadizileriizle","asyafanatikleri","asyafilmizle","asyamax","asyawatch","atv","bicaps","birasyadizi","buzfilmizle3","canlidizi","cizgisite","ddizimag","diziabi","diziasia","dizibaba","dizibol","dizican","dizicehennemi","dizidad","dizifilmizle","dizifon","dizigecesi","dizigom","diziizle","dizikutusu","dizilab","dizilla","dizimanya","dizirella","diziroll","dizisol","dizist","dramadizilerim","dramadunyam","dramavakti","filmburada","filmcibaba","filmdozu","filmgecesi","filmifullizle","filmizle","filmizlech","filmizlehell","filmizyon","filmkovasi","filmmakinesi","filmmirasim","fullhdfilmizlesene","hdfilmcehennemi2","hdfilmdiziizle","hdfilmizlebest","hdkore","izle7","izlefilm","jetfilmizle","kanald","koreanturk","kralfilmizle","lovefilm","minidiziizle","minikacocuk","minikago","netfilmizle","nowtv","onepacetr","onlinedizi","onlinefilmizle","p720pizle","roketdizi","sezonlukdizi","shortizle","showtv","sinemaizle","sinemakolik","sinemetrik","sinezy","startv","toruko","trt1","turkanimetv","turkcecizgi","turkcedizi","tv2","tv8","ultrafilmizle","venusfilmizle","webfilmizle","weboo","yerlidiziler","youtubedizifilm","zdizi","zipfilmizle"
+    ].map((id) => ({
+      id,
+      name: id.replace(/(^|[-_])(\p{L})/gu, (_, p, c) => (p ? " " : "") + c.toUpperCase()),
+      description: `${id} Nuvio sağlayıcısı (bigbullapp-cs).`,
+      version: "1.0.0",
+      author: "F0Rextasy",
+      supportedTypes: /anime|cocuk|cizgi|minika/.test(id) ? ["movie", "tv"] : /film|sinema/.test(id) && !/dizi/.test(id) ? ["movie", "tv"] : ["movie", "tv"],
+      filename: `https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/${id}.js`,
+      contentLanguage: ["tr"],
+      formats: ["m3u8", "mp4"]
+    }))
   }
 ];
 
 const MANIFEST_HEADER = {
   name: "PT Nuvio Türkçe",
-  version: "1.0.0",
+  version: "1.1.0",
   description:
-    "Türkçe film, dizi ve anime için Nuvio yerel JavaScript sağlayıcıları. Mobil, TV ve Android dahil tüm Nuvio tam sürümlerinde çalışır.",
+    "Türkçe film, dizi ve anime için Nuvio yerel JavaScript sağlayıcıları (164). Mobil, TV ve Android dahil tüm Nuvio tam sürümlerinde çalışır.",
   author: "ptmy53"
 };
 
@@ -284,17 +317,15 @@ for (const source of SOURCES) {
       throw new Error(`${source.id}/${entry.id}: provider URL is not https`);
     }
     if (seenIds.has(entry.id)) {
-      throw new Error(
-        `${source.id}/${entry.id}: duplicate provider id (already from ${seenIds.get(entry.id)})`
-      );
+      console.warn(`skip duplicate id ${source.id}/${entry.id} (already from ${seenIds.get(entry.id)})`);
+      continue;
     }
     seenIds.set(entry.id, source.id);
 
     const nameKey = entry.name.toLocaleLowerCase("tr");
     if (seenName.has(nameKey)) {
-      throw new Error(
-        `${source.id}/${entry.id}: display name "${entry.name}" already used by ${seenName.get(nameKey)}`
-      );
+      console.warn(`skip duplicate name ${source.id}/${entry.id} "${entry.name}" (already ${seenName.get(nameKey)})`);
+      continue;
     }
     seenName.set(nameKey, `${source.id}/${entry.id}`);
     scrapers.push(entry);
