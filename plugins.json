@@ -549,15 +549,15 @@
   {
     "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/Dizilla.cs3",
     "status": 1,
-    "version": 98,
+    "version": 99,
     "name": "Dizilla",
     "internalName": "Dizilla",
     "authors": [
       "keyiflerolsun"
     ],
     "description": "Dizilla tüm yabancı dizileri ücretsiz olarak Türkçe Dublaj ve altyazılı seçenekleri ile 1080P kalite izleyebileceğiniz yeni nesil yabancı dizi izleme siteniz.",
-    "fileHash": "sha256-90c83dabcc7721f82b09af6ca9342f7a213dfacea64b07bbb45c9908f04e6adf",
-    "fileSize": 35951,
+    "fileHash": "sha256-d52666911cce358f5c1278c13262f76911c6585ca76b885739a0ef1d6ba7da06",
+    "fileSize": 36211,
     "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
     "iconUrl": "https://dizilla.now/favicon.ico",
     "language": "tr",
@@ -608,7 +608,7 @@
   {
     "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziPal.cs3",
     "status": 1,
-    "version": 127,
+    "version": 129,
     "name": "DiziPal",
     "internalName": "DiziPal",
     "authors": [
@@ -616,8 +616,8 @@
       "muratcesmecioglu"
     ],
     "description": "en yeni dizileri güvenli ve hızlı şekilde sunar.",
-    "fileHash": "sha256-28a4a420e69476df03f8c9409ebf5c89f9dc631e91fd725735974bbc94cf35aa",
-    "fileSize": 39928,
+    "fileHash": "sha256-91af0a296d6b46cff71228b7bc2ae2fe1c141a46a818c918b49f2073a8128cd9",
+    "fileSize": 39929,
     "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
     "iconUrl": "https://dizipal1563.com/assets/favicon/favicon-32x32.png?v=3",
     "language": "tr",
@@ -1186,8 +1186,8 @@
   },
   {
     "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/IzleAI.cs3",
-    "status": 0,
-    "version": 7,
+    "status": 1,
+    "version": 8,
     "name": "IzleAI",
     "internalName": "IzleAI",
     "authors": [
@@ -1195,13 +1195,14 @@
       "keyiflerolsun"
     ],
     "description": "1080P yabancı film izle, Türkçe dublaj ve Türkçe altyazılı film seçenekleri ile Türkiye'nin en geniş film arşivi 720pizle Full hd film izle.",
-    "fileHash": "sha256-ea94f4c98f4aab388dd7f5a8614caa5b3b5fcc8e9670fb0258cbf128b8caf5bd",
-    "fileSize": 29488,
+    "fileHash": "sha256-94d07fc94653f9634d92cbd519de941c4123104f01fa4c06d2955eb4ae6cf61d",
+    "fileSize": 33056,
     "repositoryUrl": "https://github.com/baristomruk-max/BTVault",
     "iconUrl": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=%size%",
     "language": "tr",
     "tvTypes": [
-      "Movie"
+      "Movie",
+      "TvSeries"
     ],
     "apiVersion": 1
   },
