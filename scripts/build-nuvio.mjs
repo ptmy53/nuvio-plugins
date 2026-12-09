@@ -217,7 +217,57 @@ const SOURCES = [
       contentLanguage: ["tr"],
       formats: ["m3u8", "mp4"]
     }))
-  }
+  },
+  {
+    id: "plugin-manitux",
+    repo: "https://github.com/manitux-app/nuvio-test-plugins",
+    manifestUrl: "https://raw.githubusercontent.com/manitux-app/nuvio-test-plugins/refs/heads/main/manifest.json"
+  },
+  {
+    id: "plugin-izlelan",
+    repo: "https://github.com/ayruki",
+    manifestUrl: "https://izlelan.com/manifest.json"
+  },
+  {
+    id: "plugin-patron",
+    repo: "https://github.com/patr0nq/nuvioaddons",
+    manifestUrl: "https://raw.githubusercontent.com/patr0nq/nuvioaddons/refs/heads/main/manifest.json"
+  },
+  {
+    id: "plugin-wiojelt-wiosinema",
+    repo: "https://github.com/Wiojelt/Nuvio-Addons",
+    manifestUrl: "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/main/manifest.json"
+  },
+  {
+    id: "plugin-wiojelt-wiocinema",
+    repo: "https://github.com/Wiojelt/Nuvio-Addons",
+    manifestUrl: "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/main/wiocinema/manifest.json"
+  },
+  {
+    id: "plugin-dexter",
+    repo: "https://github.com/justemir84/nuvio-dexter-plugin",
+    manifestUrl: "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/main/manifest.json"
+  },
+  {
+    id: "plugin-jasoelys",
+    repo: "",
+    manifestUrl: "https://nuvio.jasoelys.workers.dev/manifest.json"
+  },
+  {
+    id: "plugin-burhanb3",
+    repo: "https://github.com/burhanb3/nuvio-tr-hd",
+    manifestUrl: "https://burhanb3.github.io/nuvio-tr-hd/manifest.json"
+  },
+  {
+    id: "plugin-cvnflix",
+    repo: "https://github.com/onrcvndev/nuvio-plugin-tr",
+    manifestUrl: "https://raw.githubusercontent.com/onrcvndev/nuvio-plugin-tr/main/manifest.json"
+  },
+  {
+    id: "plugin-tvmatik",
+    repo: "https://github.com/tvmatik/nuviotr-live",
+    manifestUrl: "https://raw.githubusercontent.com/tvmatik/nuviotr-live/refs/heads/main/manifest.json"
+  },
 ];
 
 const MANIFEST_HEADER = {

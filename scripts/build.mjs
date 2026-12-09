@@ -70,7 +70,42 @@ const SOURCES = [
     id: "cs-kraptor",
     name: "CS Kraptor",
     url: "https://raw.githubusercontent.com/aytzey/cs-kraptor/refs/heads/builds/plugins.json"
-  }
+  },
+  {
+    id: "wiojelt-wiosinema-cs",
+    name: "WioSinema CS",
+    url: "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/plugins.json"
+  },
+  {
+    id: "wiojelt-turksinema-cs",
+    name: "TurkSinema CS",
+    url: "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/plugins.json"
+  },
+  {
+    id: "wiojelt-wiokids-cs",
+    name: "WioKids CS",
+    url: "https://raw.githubusercontent.com/Wiojelt/WioKids/builds/plugins.json"
+  },
+  {
+    id: "wiojelt-wioanime-cs",
+    name: "WioAnime CS",
+    url: "https://raw.githubusercontent.com/Wiojelt/WioAnime/main/catalogs/plugins.json"
+  },
+  {
+    id: "mrc-cs",
+    name: "MRC CS",
+    url: "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/plugins.json"
+  },
+  {
+    id: "neo-cs",
+    name: "NeO CS",
+    url: "https://raw.githubusercontent.com/neoser1984/neowatch/builds/plugins.json"
+  },
+  {
+    id: "bigbullapp-cs",
+    name: "BigBullApp CS",
+    url: "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/plugins.json"
+  },
 ];
 
 const CACHE_DIR = path.join(ROOT, ".cache");

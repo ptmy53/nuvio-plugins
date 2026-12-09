@@ -45,6 +45,39 @@
         "series"
       ],
       "url": "https://mhtakif.github.io/SonEklenenler/manifest.json"
+    },
+    {
+      "name": "izlelan Katalog",
+      "id": "catalog-izlelan",
+      "version": "1.0.0",
+      "types": [
+        "movie",
+        "series"
+      ],
+      "kind": "catalog",
+      "url": "https://katalog.izlelan.com/manifest.json"
+    },
+    {
+      "name": "izlemeli.com Katalog",
+      "id": "catalog-izlemeli",
+      "version": "1.0.0",
+      "types": [
+        "movie",
+        "series"
+      ],
+      "kind": "catalog",
+      "url": "https://izlemeli.github.io/nuvio/tr/manifest.json"
+    },
+    {
+      "name": "jasoelys Katalog",
+      "id": "catalog-jasoelys",
+      "version": "1.0.0",
+      "types": [
+        "movie",
+        "series"
+      ],
+      "kind": "catalog",
+      "url": "https://katalog.jasoelys.workers.dev/manifest.json"
     }
   ]
 }

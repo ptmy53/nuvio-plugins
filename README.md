@@ -6,17 +6,22 @@ Nuvio'nun kendi JavaScript motorunda çalışır; harici sunucu veya hesap gerek
 
 ## Adresler (kopyala-yapıştır)
 
-**Nuvio (Mobil + TV + Android, JS manifest — 178 sağlayıcı):**
+**Nuvio (Mobil + TV + Android, JS manifest — 285 sağlayıcı):**
 ```
 https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/manifest.json
 ```
 
-**Katalog / eklenti listesi (SUPREME, Popcorn Notes, Turkish Audio Finder, Son Eklenenler):**
+**Katalog / eklenti listesi (7 katalog eklentisi):**
 ```
 https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/addons.json
 ```
 
-**CloudStream / Nuvio TV CS3 depo (118 `.cs3` uzantısı):**
+**Koleksiyonlar:**
+```
+https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/collections.json
+```
+
+**CloudStream / Nuvio TV CS3 depo (298 `.cs3` uzantısı):**
 ```
 https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/plugins.json
 ```
@@ -48,10 +53,11 @@ https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/repo.json
 
 | | |
 |---|---|
-| Nuvio JS sağlayıcısı | **178** (kataloglar ve canlı TV/M3U dahil) |
-| JS kaynak girdisi | 10 (8 benzersiz depo) |
-| Katalog eklentisi | 4 |
-| CloudStream `.cs3` uzantısı | 118 |
+| Nuvio JS sağlayıcısı | **285** (kataloglar ve canlı TV/M3U dahil) |
+| JS kaynak girdisi | 20 |
+| Katalog eklentisi | 7 |
+| Koleksiyon | 1 |
+| CloudStream `.cs3` uzantısı | 298 |
 | Cihazda kayıtlı depo (yedek) | 20 + 4 eklenti |
 | Platform | Nuvio Mobile, Nuvio TV, Android TV (tam sürüm) |
 | Dil | Türkçe ağırlıklı |
@@ -59,8 +65,9 @@ https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/repo.json
 
 Sağlayıcıların tam listesi: **[PROVIDERS.md](PROVIDERS.md)**
 
-Katalog eklentileri ve cihazda kayıtlı tüm depolar:
+Katalog eklentileri, koleksiyonlar ve cihazda kayıtlı tüm depolar:
 **[ADDONS.md](ADDONS.md)** / **[addons.json](addons.json)** /
+**[collections.json](collections.json)** /
 **[backup/nuvio-device-repos.json](backup/nuvio-device-repos.json)**
 
 ### Kaynaklar ve lisanslar
@@ -75,7 +82,16 @@ Katalog eklentileri ve cihazda kayıtlı tüm depolar:
 | [Wekmed/nuvio](https://github.com/Wekmed/nuvio) | 7 | belirtilmemiş |
 | [mhr-1453/nuvio-mhr-1453](https://github.com/mhr-1453/nuvio-mhr-1453) | 5 | belirtilmemiş |
 | [re-cox/cloudstream-dizi-repo](https://github.com/re-cox/cloudstream-dizi-repo) | 1 | belirtilmemiş |
-| **Toplam** | **178** | |
+| [manitux-app/nuvio-test-plugins](https://github.com/manitux-app/nuvio-test-plugins) | 2 | belirtilmemiş |
+| [ayruki (izlelan)](https://izlelan.com/manifest.json) | 38 | belirtilmemiş |
+| [patr0nq/nuvioaddons](https://github.com/patr0nq/nuvioaddons) | 11 | belirtilmemiş |
+| [Wiojelt/Nuvio-Addons](https://github.com/Wiojelt/Nuvio-Addons) | 27 | belirtilmemiş |
+| [justemir84/nuvio-dexter-plugin](https://github.com/justemir84/nuvio-dexter-plugin) | 17 | belirtilmemiş |
+| [jasoelys](https://nuvio.jasoelys.workers.dev/manifest.json) | 0 | belirtilmemiş |
+| [burhanb3/nuvio-tr-hd](https://github.com/burhanb3/nuvio-tr-hd) | 7 | belirtilmemiş |
+| [onrcvndev/nuvio-plugin-tr](https://github.com/onrcvndev/nuvio-plugin-tr) | 3 | belirtilmemiş |
+| [tvmatik/nuviotr-live](https://github.com/tvmatik/nuviotr-live) | 2 | belirtilmemiş |
+| **Toplam** | **285** | |
 
 Bu depo sağlayıcı kodlarını kopyalamaz; `manifest.json` her sağlayıcıyı kendi
 kaynak deposundaki güncel dosyaya mutlak URL ile bağlar. Böylece upstream
@@ -84,10 +100,13 @@ filtreler kaldırılmıştır; canlı TV kataloğu (`anthology_tv`) ve M3U liste
 manifest içindedir. Canlı kataloglar aramada gecikme yaratabilir; istersen ilgili
 sağlayıcıları Nuvio arayüzünden kapatabilirsin.
 
+Kaynak listelerinden biri:
+[NuvioTR/nuvio-tr-repos](https://github.com/NuvioTR/nuvio-tr-repos).
+
 ## Aynı depodaki CloudStream dizini
 
-`plugins.json`, on bir CloudStream deposunun birleştirilmiş hâlidir (266 kayıt →
-118 benzersiz `.cs3` uzantısı). Yalnızca CloudStream'de ve CS3 yükleyicisi olan
+`plugins.json`, on sekiz CloudStream deposunun birleştirilmiş hâlidir (696 kayıt
+→ 298 benzersiz `.cs3` uzantısı). Yalnızca CloudStream'de ve CS3 yükleyicisi olan
 Nuvio TV Android tam sürümünde kullanılabilir; **Nuvio Mobile `.cs3` çalıştıramaz**.
 
 | Kaynak | Kayıt |
@@ -103,30 +122,30 @@ Nuvio TV Android tam sürümünde kullanılabilir; **Nuvio Mobile `.cs3` çalı�
 | Bushido (Bushidotv) | 9 |
 | BlackHope CloudStream Plugins | 13 |
 | CS Kraptor (aytzey) | 48 |
-| **Toplam** | **266 kayıt → 118 sağlayıcı** (56 mükerrer ayıklanmış) |
+| WioSinema CS | 43 |
+| TurkSinema CS | 118 |
+| WioKids CS | 11 |
+| WioAnime CS | 10 |
+| MRC CS | 73 |
+| NeO CS | 37 |
+| BigBullApp CS | 138 |
+| **Toplam** | **696 kayıt → 298 sağlayıcı** (113 mükerrer ayıklanmış) |
 
 CloudStream: **Eklentiler → Depo ekle** yoluna bu adresi yapıştır.
 
 ## En fazla kaynak için (önerilen)
 
-- **Nuvio Mobile (Android/iOS):** `manifest.json` ekle (178 JS sağlayıcı). Mobile yalnızca bunu çalıştırır.
+- **Nuvio Mobile (Android/iOS):** `manifest.json` ekle (285 JS sağlayıcı). Mobile yalnızca bunu çalıştırır.
 - **Nuvio TV / Android TV tam sürüm:** `manifest.json` + `plugins.json` + katalog eklentileri.
 
-## Neden 118 değil 178 sağlayıcı?
+## Neden 298 değil 285 sağlayıcı?
 
-`plugins.json` içindeki 118 kayıt derlenmiş CloudStream uzantısıdır (`.cs3`).
+`plugins.json` içindeki 298 kayıt derlenmiş CloudStream uzantısıdır (`.cs3`).
 Nuvio Mobile yalnızca JavaScript sağlayıcı çalıştırdığı için bu dosyalar orada
 kullanılamaz. Bu depodaki `manifest.json`, Türkçe siteler için mevcut/portlanmış
 Nuvio JavaScript sağlayıcılarını bir araya getirir (CloudStream Kotlin
 kaynaklarının JS karşılıkları dahil). JavaScript portu bulunmayan CloudStream
 uzantıları yalnızca CS3 destekli istemcilerde (`plugins.json`) kalır.
-
-Yeni CloudStream kaynakları (Kekik, Nik, Sinetech, Bushido, BlackHope, CS
-Kraptor) için eşleşen sitelerin JS portları eklendi: BelgeselX, DiziBox, İnatTV,
-RecTV, TLC Türkiye, WebdramaTurkey2, YesilCamTv, DMAX, Dizikorea3, FilmEkseni,
-SetFilm, Diziyo, DiziLife, CizgiMax, ÇizgiVeDizi, FullHDFilmizlesene; ayrıca
-bigbullapp-cs ve cihazdaki diğer depoların (mhr-1453, re-cox) Türkçe Nuvio
-scraper havuzu topluca dahil edildi.
 
 ## Yeniden üretme
 

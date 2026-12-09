@@ -10,7 +10,7 @@ Kaynak: Mi Box 3 (192.168.1.7), Nuvio 1.2.0-beta.5, Uzantılar ekranı (09.12.20
 | Yoru's Repo | 29 | _(doğrulanmadı)_ |
 | Asura Synthesis | 17 | _(doğrulanmadı)_ |
 | Phisher's Repo | 51 | _(doğrulanmadı)_ |
-| PT Nuvio TÜRKİYE | 178 | `https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/manifest.json` |
+| PT Nuvio TÜRKİYE | 285 | `https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/manifest.json` |
 | BigBullApp | 142 | `https://github.com/F0Rextasy/bigbullapp-cs` |
 | Manitux Nuvio Plugins | 8 | _(doğrulanmadı)_ |
 | CVNFLIX TÜRKİYE | 24 | _(doğrulanmadı)_ |

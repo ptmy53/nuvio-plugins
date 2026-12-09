@@ -1,0 +1,12 @@
+{
+  "name": "PT Nuvio Koleksiyonları",
+  "description": "Nuvio koleksiyon URL'leri.",
+  "version": "1.0.0",
+  "collections": [
+    {
+      "name": "izlemeli.com Koleksiyon",
+      "id": "collection-izlemeli",
+      "url": "https://raw.githubusercontent.com/izlemeli/nuvio/refs/heads/main/collections.json"
+    }
+  ]
+}
