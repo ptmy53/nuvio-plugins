@@ -1,6 +1,6 @@
 ﻿{
   "name": "PT Nuvio Turkce",
-  "description": "Merged CloudStream extension index (137 providers) for CloudStream and Nuvio TV",
+  "description": "Merged CloudStream extension index (118 providers) for CloudStream and Nuvio TV",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/plugins.json"
