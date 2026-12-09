@@ -1,0 +1,127 @@
+{
+  "source": "Nuvio TV 192.168.1.7:5555 - Ayarlar > İçerik ve Keşif > Uzantılar",
+  "exportedAt": "2026-12-09",
+  "repoCount": 20,
+  "providerCountOnDevice": 669,
+  "repos": [
+    {
+      "name": "Turkish Nuvio",
+      "providers": 4,
+      "url": "https://raw.githubusercontent.com/fmustafayaman/turkish-nuvio/main/manifest.json"
+    },
+    {
+      "name": "MoOnCrOwN-NUVİO",
+      "providers": 18,
+      "url": "https://raw.githubusercontent.com/mooncrown04/nuviotr/main/manifest.json"
+    },
+    {
+      "name": "Wekmed Turkish Repo",
+      "providers": 16,
+      "url": "https://raw.githubusercontent.com/Wekmed/nuvio/main/manifest.json"
+    },
+    {
+      "name": "Yoru's Repo",
+      "providers": 29,
+      "url": null
+    },
+    {
+      "name": "Asura Synthesis",
+      "providers": 17,
+      "url": null
+    },
+    {
+      "name": "Phisher's Repo",
+      "providers": 51,
+      "url": null
+    },
+    {
+      "name": "PT Nuvio TÜRKİYE",
+      "providers": 164,
+      "url": "https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/manifest.json"
+    },
+    {
+      "name": "BigBullApp",
+      "providers": 142,
+      "url": "https://github.com/F0Rextasy/bigbullapp-cs"
+    },
+    {
+      "name": "Manitux Nuvio Plugins",
+      "providers": 8,
+      "url": null
+    },
+    {
+      "name": "CVNFLIX TÜRKİYE",
+      "providers": 24,
+      "url": null
+    },
+    {
+      "name": "izlelan",
+      "providers": 38,
+      "url": null
+    },
+    {
+      "name": "Anthology",
+      "providers": 33,
+      "url": "https://raw.githubusercontent.com/falsisdev/anthology/main/manifest.json"
+    },
+    {
+      "name": "Nuvio TR HD",
+      "providers": 7,
+      "url": null
+    },
+    {
+      "name": "WioSinema",
+      "providers": null,
+      "url": null
+    },
+    {
+      "name": "han's mega",
+      "providers": 38,
+      "url": null
+    },
+    {
+      "name": "DiziBOX TV for Nuvio",
+      "providers": 1,
+      "url": null
+    },
+    {
+      "name": "HDFilmCehennemi for Nuvio",
+      "providers": null,
+      "url": null
+    },
+    {
+      "name": "patr0n Nuvio Eklentileri",
+      "providers": 11,
+      "url": null
+    },
+    {
+      "name": "mhr-1453'ün deposu",
+      "providers": 13,
+      "url": "https://raw.githubusercontent.com/mhr-1453/nuvio-mhr-1453/refs/heads/main/manifest.json"
+    },
+    {
+      "name": "re-cox TR (Nuvio JS)",
+      "providers": 18,
+      "url": "https://raw.githubusercontent.com/re-cox/cloudstream-dizi-repo/main/nuvio/manifest.json"
+    }
+  ],
+  "extraAddons": [
+    {
+      "name": "SUPREME",
+      "url": "https://supreme.aqvenr.workers.dev/eyJwcm92aWRlcnMiOlsidG9ycmVudGlvIiwidG9ycmVudHNkYiIsInBpcGUiLCJtZXRlb3IiLCJtZWRpYWZ1c2lvbiIsImV6dHYiLCJ0cGIiLCIxMzM3eCIsIm55YWEiLCJydXRvciIsImtuYWJlbiIsImJpdHNlYXJjaCIsImJ0NGciLCJ0b3Jsb2NrIiwidG9ycmVudGZ1bmsiLCJydXRyYWNrZXIiLCJ5b3VyYml0dG9ycmVudCIsImV4dCJdLCJxdWFsaXR5RmlsdGVyIjpbIjRrIl0sIm1pblNlZWRlcnMiOjAsInNvcnRPcmRlciI6InF1YWxpdHkifQ/manifest.json"
+    },
+    {
+      "name": "Popcorn Notes (TR altyazı)",
+      "url": "https://popcorn-notes.lsoares.workers.dev/langs=tur&skip=facts,trivia,goofs,ratings,characters&scares=on&soundtrack=on&sdh=on/manifest.json"
+    },
+    {
+      "name": "Turkish Audio Finder",
+      "url": "https://gokef.github.io/turkish-audio-finder/manifest.json"
+    },
+    {
+      "name": "Son Eklenenler (Türkçe Dublaj)",
+      "url": "https://mhtakif.github.io/SonEklenenler/manifest.json"
+    }
+  ],
+  "note": "URL=null ise cihaz arayüzünde adı görülen, kaynak adresi henüz doğrulanmamış depodur."
+}

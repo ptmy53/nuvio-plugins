@@ -205,6 +205,18 @@ const SOURCES = [
     includeIds: ["filmekseni", "patron-setfilm", "diziyo", "cizgimax", "cizgivedizi", "dizilife"]
   },
   {
+    // Repos currently registered on the TV box (Mi Box 3). Provider code stays
+    // in the upstream repo; only absolute URLs are stored in our manifest.
+    id: "mhr-1453",
+    repo: "https://github.com/mhr-1453/nuvio-mhr-1453",
+    manifestUrl: "https://raw.githubusercontent.com/mhr-1453/nuvio-mhr-1453/refs/heads/main/manifest.json"
+  },
+  {
+    id: "re-cox",
+    repo: "https://github.com/re-cox/cloudstream-dizi-repo",
+    manifestUrl: "https://raw.githubusercontent.com/re-cox/cloudstream-dizi-repo/main/nuvio/manifest.json"
+  },
+  {
     // Bulk-import every remaining bigbullapp Nuvio JS provider not already
     // covered above. These are real getStreams() scrapers (same repo as the
     // hand-picked ports) and give Nuvio much wider source coverage.
@@ -231,7 +243,7 @@ const MANIFEST_HEADER = {
   name: "PT Nuvio Türkçe",
   version: "1.1.0",
   description:
-    "Türkçe film, dizi ve anime için Nuvio yerel JavaScript sağlayıcıları (164). Mobil, TV ve Android dahil tüm Nuvio tam sürümlerinde çalışır.",
+    "Türkçe film, dizi ve anime için Nuvio yerel JavaScript sağlayıcıları (__COUNT__). Mobil, TV ve Android dahil tüm Nuvio tam sürümlerinde çalışır.",
   author: "ptmy53"
 };
 
@@ -358,7 +370,11 @@ for (const source of SOURCES) {
 
 scrapers.sort((a, b) => a.name.localeCompare(b.name, "tr"));
 
-const manifest = { ...MANIFEST_HEADER, scrapers };
+const manifest = {
+  ...MANIFEST_HEADER,
+  description: MANIFEST_HEADER.description.replace("__COUNT__", String(scrapers.length)),
+  scrapers
+};
 report.total = scrapers.length;
 
 await mkdir(path.join(ROOT, ".cache"), { recursive: true });

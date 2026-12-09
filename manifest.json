@@ -1,7 +1,7 @@
 {
   "name": "PT Nuvio Türkçe",
   "version": "1.1.0",
-  "description": "Türkçe film, dizi ve anime için Nuvio yerel JavaScript sağlayıcıları (164). Mobil, TV ve Android dahil tüm Nuvio tam sürümlerinde çalışır.",
+  "description": "Türkçe film, dizi ve anime için Nuvio yerel JavaScript sağlayıcıları (170). Mobil, TV ve Android dahil tüm Nuvio tam sürümlerinde çalışır.",
   "author": "ptmy53",
   "scrapers": [
     {
@@ -861,6 +861,30 @@
         "mp4"
       ],
       "enabled": true
+    },
+    {
+      "id": "dizi89",
+      "name": "Dizi89",
+      "description": "Dizi89 (dizi89.life) uzerinden Turkce altyazili ve dublajli yabanci dizi, anime ve film akislari (m3u8, altyazi).",
+      "version": "1.0.0",
+      "author": "Dizi89 Scraper",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/mhr-1453/nuvio-mhr-1453/refs/heads/main/providers/dizi89.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
     },
     {
       "id": "diziabi",
@@ -1838,6 +1862,51 @@
       "enabled": true
     },
     {
+      "id": "filmizlebaba",
+      "name": "FilmIzleBaba",
+      "description": "FilmIzleBaba (filmizlebabam.click) uzerinden TMDB eslesmeli Turkce film ve dizi akislari (m3u8, tr/en ses ve altyazi).",
+      "version": "1.0.0",
+      "author": "FilmIzleBaba Scraper",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/mhr-1453/nuvio-mhr-1453/refs/heads/main/providers/filmizlebaba.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "filmizyon",
+      "name": "FilmIzyon",
+      "description": "FilmIzyon (filmizyon.net) uzerinden Turkce film ve dizi akislari (m3u8, altyazi).",
+      "version": "1.0.0",
+      "author": "FilmIzyon Scraper",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/mhr-1453/nuvio-mhr-1453/refs/heads/main/providers/filmizyon.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "filmifullizle",
       "name": "Filmifullizle",
       "description": "filmifullizle Nuvio sağlayıcısı (bigbullapp-cs).",
@@ -1908,26 +1977,6 @@
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmizlehell.js",
-      "contentLanguage": [
-        "tr"
-      ],
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "enabled": true
-    },
-    {
-      "id": "filmizyon",
-      "name": "Filmizyon",
-      "description": "filmizyon Nuvio sağlayıcısı (bigbullapp-cs).",
-      "version": "1.0.0",
-      "author": "F0Rextasy",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/filmizyon.js",
       "contentLanguage": [
         "tr"
       ],
@@ -2399,6 +2448,30 @@
       "enabled": true
     },
     {
+      "id": "jetfilmizle",
+      "name": "JetFilmIzle",
+      "description": "JetFilmizle (jetfilmizle2.biz) uzerinden TMDB eslesmeli Turkce film ve dizi akislari (m3u8, altyazi).",
+      "version": "1.0.0",
+      "author": "JetFilmIzle Scraper",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/mhr-1453/nuvio-mhr-1453/refs/heads/main/providers/jetfilmizle.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr",
+        "ja"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "csnuvio-jetfilmizle",
       "name": "JetFilmizle",
       "description": "JetFilmizle Türkçe film kaynakları",
@@ -2821,6 +2894,30 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "powersinema",
+      "name": "PowerSinema",
+      "description": "PowerSinema m3u listesi uzerinden IMDb eslesmeli Turkce film ve dizi akislari (m3u8, altyazi).",
+      "version": "1.0.0",
+      "author": "PowerSinema Scraper",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/mhr-1453/nuvio-mhr-1453/refs/heads/main/providers/powersinema.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
       "author": "falsisdev",
       "version": "1.8.45",
       "enabled": true,
@@ -2954,6 +3051,30 @@
         "meta",
         "stream"
       ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "selcukflix",
+      "name": "SelcukFlix",
+      "description": "SelcukFlix - Otomatik domain takipli Türkçe dizi ve film kaynağı",
+      "version": "1.5.0",
+      "author": "re-cox",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/re-cox/cloudstream-dizi-repo/main/nuvio/providers/selcukflix.js",
+      "enabled": true,
+      "logo": "https://www.google.com/s2/favicons?domain=selcukflix.app&sz=64",
+      "contentLanguage": [
+        "tr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
       "supportsExternalPlayer": true
     },
     {
@@ -3289,6 +3410,28 @@
         "mp4"
       ],
       "enabled": true
+    },
+    {
+      "id": "superfilmizle",
+      "name": "SuperFilmIzle",
+      "description": "SuperFilmIzle (superfilmizle2.icu) uzerinden Turkce film ve dizi akislari (m3u8, altyazi).",
+      "version": "1.0.0",
+      "author": "SuperFilmIzle Scraper",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/mhr-1453/nuvio-mhr-1453/refs/heads/main/providers/superfilmizle.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
     },
     {
       "id": "csnuvio-tavsiyefilmizle",
