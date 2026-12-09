@@ -1,7 +1,7 @@
 {
   "name": "PT Nuvio Türkçe",
   "version": "1.1.0",
-  "description": "Türkçe film, dizi ve anime için Nuvio yerel JavaScript sağlayıcıları (170). Mobil, TV ve Android dahil tüm Nuvio tam sürümlerinde çalışır.",
+  "description": "Türkçe film, dizi ve anime için Nuvio yerel JavaScript sağlayıcıları (178). Mobil, TV ve Android dahil tüm Nuvio tam sürümlerinde çalışır.",
   "author": "ptmy53",
   "scrapers": [
     {
@@ -295,6 +295,59 @@
           "extra": [
             {
               "name": "search",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "anthology_tv",
+      "name": "Anthology Canlı TV",
+      "description": "Tüm Türkçe Ulusal, Spor, Haber, Sinema, Belgesel, Çocuk, Müzik ve Yerel Canlı TV kanalları tek bir birleşik Vessel eklentisinde.",
+      "version": "1.8.45",
+      "author": "falsisdev",
+      "supportedTypes": [
+        "tv",
+        "channel"
+      ],
+      "idPrefixes": [
+        "tv:",
+        "tv_",
+        "tmdb_",
+        "iptv_",
+        "nv_"
+      ],
+      "filename": "https://raw.githubusercontent.com/falsisdev/anthology/main/providers/anthology_tv.js",
+      "enabled": true,
+      "formats": [
+        "hls",
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "logo": "https://raw.githubusercontent.com/falsisdev/anthology-vessel/main/assets/canli/default_tv.png",
+      "contentLanguage": [
+        "tr"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "anthology_tv_list",
+          "name": "Anthology Canlı TV",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
               "isRequired": false
             }
           ]
@@ -715,6 +768,26 @@
       "enabled": true
     },
     {
+      "id": "csnuvio-catalog",
+      "name": "CSNuvio Ana Sayfa Kataloğu",
+      "description": "CSNuvio birleşik film, dizi ve anime ana sayfa kataloğu",
+      "version": "1.0.16",
+      "author": "gs",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/csprofesor/csnuvio/main/providers/catalog.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "cizgivedizi",
       "name": "ÇizgiVeDizi",
       "description": "Türkçe çizgi film, animasyon dizi ve filmler. cizgivedizi.com üzerinden Sibnet/MailRu/MP4Upload stream sağlar.",
@@ -1032,23 +1105,24 @@
       "enabled": true
     },
     {
-      "id": "dizibox",
-      "name": "Dizibox",
-      "description": "Dizibox dizi kaynaklari (king.php -> sheila HLS).",
-      "version": "1.0.12",
-      "author": "F0Rextasy",
+      "id": "csnuvio-dizibox",
+      "name": "DiziBox",
+      "description": "DiziBox Türkçe yabancı dizi kaynakları",
+      "version": "1.0.16",
+      "author": "gs",
       "supportedTypes": [
+        "movie",
         "tv"
       ],
-      "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizibox.js",
-      "logo": "https://dizibox.live/favicon.ico",
+      "filename": "https://raw.githubusercontent.com/csprofesor/csnuvio/main/providers/dizibox.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
       "contentLanguage": [
         "tr"
-      ],
-      "formats": [
-        "m3u8"
-      ],
-      "enabled": true
+      ]
     },
     {
       "id": "diziboxizle",
@@ -2127,27 +2201,26 @@
       ]
     },
     {
-      "id": "fullhdfilm",
-      "name": "FullHDFilmizlesene",
-      "description": "Türkçe dublaj/altyazılı film kaynağı — fullhdfilmizlesene.now",
-      "version": "1.4.1",
-      "author": "turkish-nuvio",
+      "id": "fullhdfilmizlesene",
+      "name": "FullHdFilmizlesene",
+      "description": "Sinema zevkini evinize kadar getirdik. Türkiye'nin lider Film sitesinde, en yeni filmleri Full HD izleyin.",
+      "version": "1.0.0",
+      "author": "MoOnCrOwN",
       "supportedTypes": [
         "movie"
       ],
-      "filename": "https://raw.githubusercontent.com/fmustafayaman/turkish-nuvio/main/providers/fullhdfilm.js",
+      "filename": "https://raw.githubusercontent.com/mooncrown04/nuviotr/main/providers/fullhdfilmizlesene.js",
       "enabled": true,
-      "logo": "https://www.fullhdfilmizlesene.now/favicon.ico",
-      "contentLanguage": [
-        "tr"
-      ],
       "formats": [
+        "mp4",
+        "mkv",
+        "hls",
         "m3u8"
       ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true,
-      "hasSettings": true
+      "logo": "https://www.google.com/s2/favicons?domain=www.fullhdfilmizlesene.de&sz=%size%",
+      "contentLanguage": [
+        "tr"
+      ]
     },
     {
       "id": "hdfilmcehennemi",
@@ -2448,30 +2521,6 @@
       "enabled": true
     },
     {
-      "id": "jetfilmizle",
-      "name": "JetFilmIzle",
-      "description": "JetFilmizle (jetfilmizle2.biz) uzerinden TMDB eslesmeli Turkce film ve dizi akislari (m3u8, altyazi).",
-      "version": "1.0.0",
-      "author": "JetFilmIzle Scraper",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "anime"
-      ],
-      "filename": "https://raw.githubusercontent.com/mhr-1453/nuvio-mhr-1453/refs/heads/main/providers/jetfilmizle.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "contentLanguage": [
-        "tr",
-        "ja"
-      ],
-      "limited": false,
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "csnuvio-jetfilmizle",
       "name": "JetFilmizle",
       "description": "JetFilmizle Türkçe film kaynakları",
@@ -2592,6 +2641,26 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "csnuvio-kultfilmler",
+      "name": "KültFilmler",
+      "description": "KültFilmler Türkçe film kaynakları",
+      "version": "1.0.16",
+      "author": "gs",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/csprofesor/csnuvio/main/providers/kultfilmler.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
       "id": "liderfilmizle",
       "name": "LiderFilm",
       "description": "LiderFilm (liderfilmizle.vip) yerli & yabancı film ve dizi arşivi; 1080p HLS ve WebVTT altyazıları.",
@@ -2664,6 +2733,49 @@
       "enabled": true
     },
     {
+      "id": "m3u",
+      "name": "M3u",
+      "description": "M3u Film, Dizi İzleme",
+      "version": "1.0.0",
+      "author": "MoOnCrOwN",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/mooncrown04/nuviotr/main/providers/M3U/m3u.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "hls",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "m3u_provider",
+      "name": "M3U Birleşik",
+      "description": "birlesik.m3u dosyasından TMDB eşleştirmeli stream. Vidmody, m3u8 ve direkt linkler desteklenir.",
+      "version": "1.0.0",
+      "author": "Wekmed",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/Wekmed/nuvio/main/providers/m3u_provider.js",
+      "enabled": true,
+      "contentLanguage": [
+        "tr"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
+    },
+    {
       "id": "minidiziizle",
       "name": "Minidiziizle",
       "description": "minidiziizle Nuvio sağlayıcısı (bigbullapp-cs).",
@@ -2722,6 +2834,126 @@
         "mp4"
       ],
       "enabled": true
+    },
+    {
+      "id": "m3u.mooncrown.addon",
+      "name": "MoOnCrOwN M3U",
+      "description": "Otomatik M3U Katalog ve Yayın Eklentisi",
+      "logo": "https://play-lh.googleusercontent.com/brwGNmr7IjA_MKk_TTPs0va10hdKE_bD_a1lnKoiMuCayW98EHpRv55edA6aEoJlmwfX=w240-h480",
+      "version": "1.0.1",
+      "author": "MoOnCrOwN",
+      "types": [
+        "tv",
+        "movie"
+      ],
+      "idPrefixes": [
+        "tv_",
+        "tmdb_",
+        "iptv_",
+        "nv_"
+      ],
+      "catalogs": [
+        {
+          "type": "tv",
+          "id": "mooncrown_m3u_list",
+          "name": "MoOnCrOwN Canlı TV",
+          "extra": [
+            {
+              "name": "search",
+              "isRequired": false
+            },
+            {
+              "name": "genre",
+              "isRequired": false
+            }
+          ]
+        }
+      ],
+      "resources": [
+        "catalog",
+        "meta",
+        "stream"
+      ],
+      "filename": "https://raw.githubusercontent.com/mooncrown04/nuviotr/main/providers/M3U/ListM3u.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "hls",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr"
+      ],
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ]
+    },
+    {
+      "id": "MoOnCrOwNDiziM3U",
+      "name": "MoOnCrOwNDiziM3U",
+      "description": "PowerBoard,Zerk  kaynaklarından  en yeni dizileri güvenli ve hızlı şekilde sunar.",
+      "version": "1.0.0",
+      "author": "MoOnCrOwN",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/mooncrown04/nuviotr/main/providers/MoOnCrOwNDiziM3U.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "hls",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "MoOnCrOwNFilmM3U",
+      "name": "MoOnCrOwNFilmM3U",
+      "description": "PowerBoard,Zerk ve  Lundeor kaynaklarından  en yeni filmlleri güvenli ve hızlı şekilde sunar.",
+      "version": "1.0.0",
+      "author": "MoOnCrOwN",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/mooncrown04/nuviotr/main/providers/MoOnCrOwNFilmM3U.js",
+      "enabled": false,
+      "formats": [
+        "mp4",
+        "mkv",
+        "hls",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr"
+      ]
+    },
+    {
+      "id": "moonvidmodyfilmdizi",
+      "name": "MoonVidmodyFilmDizi",
+      "description": "En yeni filmlleri güvenli ve hızlı şekilde sunar.",
+      "version": "1.0.0",
+      "author": "MoOnCrOwN",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/mooncrown04/nuviotr/main/providers/moonvidmodyfilmdizi.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "mkv",
+        "hls",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "tr",
+        "en"
+      ]
     },
     {
       "id": "netfilmizle",

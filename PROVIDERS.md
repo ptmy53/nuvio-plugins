@@ -1,6 +1,6 @@
 # Nuvio Sağlayıcıları
 
-`manifest.json` tarafından yüklenen 170 yerel JavaScript sağlayıcısı.
+`manifest.json` tarafından yüklenen 178 yerel JavaScript sağlayıcısı.
 Bu dosya `npm run build:nuvio` ile otomatik üretilir.
 
 | Sağlayıcı | Türler | Formatlar | Ayarlar | Platform | Sürüm | Kaynak |
@@ -15,6 +15,7 @@ Bu dosya `npm run build:nuvio` ile otomatik üretilir.
 | AniMOM | tv, movie, anime | mp4, hls | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
 | Anizium | tv, movie, anime | mp4 | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
 | Anizm | tv, movie, anime | mp4, hls | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
+| Anthology Canlı TV | tv, channel | hls, m3u8, mp4, mkv | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
 | Anthology Diziler (Ulusal Ağlar) | movie, tv | hls, m3u8 | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
 | Anthology+ | movie, tv, series, anime | hls, m3u8, mp4 | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
 | AsyaAnimeleri | tv, movie | mp4, hls, m3u8 | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
@@ -33,6 +34,7 @@ Bu dosya `npm run build:nuvio` ile otomatik üretilir.
 | CinemaCity | movie, tv | mp4, m3u8 | — | tümü | 1.0.0 | https://github.com/mooncrown04/nuviotr |
 | CizgiMax | tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/Wekmed/nuvio |
 | Cizgisite | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |
+| CSNuvio Ana Sayfa Kataloğu | movie, tv | m3u8, mp4 | — | tümü | 1.0.16 | https://github.com/csprofesor/csnuvio |
 | ÇizgiVeDizi | tv, movie | m3u8, mp4 | — | tümü | 1.1.0 | https://github.com/Wekmed/nuvio |
 | DDizi | movie, tv | mp4, hls, m3u8 | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
 | DDiziBox | movie, tv, series | hls, m3u8 | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
@@ -44,7 +46,7 @@ Bu dosya `npm run build:nuvio` ile otomatik üretilir.
 | DiziBak | movie, tv | mp4, hls, m3u8 | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
 | Dizibal | movie, tv | m3u8 | var | tümü | 1.4.0 | https://github.com/fmustafayaman/turkish-nuvio |
 | Dizibol | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |
-| Dizibox | tv | m3u8 | — | tümü | 1.0.12 | https://github.com/F0Rextasy/bigbullapp-cs |
+| DiziBox | movie, tv | m3u8, mp4 | — | tümü | 1.0.16 | https://github.com/csprofesor/csnuvio |
 | DiziBoxİzle | movie, tv | mp4, hls, m3u8 | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
 | Dizican | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |
 | Dizicehennemi | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |
@@ -94,7 +96,7 @@ Bu dosya `npm run build:nuvio` ile otomatik üretilir.
 | Filmmirasim | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |
 | FilmModu | movie, tv | hls, m3u8 | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
 | FullHDFilm | movie, tv | m3u8, mp4 | — | tümü | 1.0.16 | https://github.com/csprofesor/csnuvio |
-| FullHDFilmizlesene | movie | m3u8 | var | tümü | 1.4.1 | https://github.com/fmustafayaman/turkish-nuvio |
+| FullHdFilmizlesene | movie | mp4, mkv, hls, m3u8 | — | tümü | 1.0.0 | https://github.com/mooncrown04/nuviotr |
 | HDFilmCehennemi | movie, tv | hls, m3u8 | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
 | Hdfilmcehennemi2 | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |
 | HDFilmDelisi | movie, tv | hls, m3u8 | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
@@ -107,17 +109,23 @@ Bu dosya `npm run build:nuvio` ile otomatik üretilir.
 | Izlefilm | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |
 | İnatTV Dizi | tv | m3u8 | — | tümü | 1.0.3 | https://github.com/F0Rextasy/bigbullapp-cs |
 | İnatTV Filmler | movie | m3u8, mp4 | — | tümü | 1.0.5 | https://github.com/F0Rextasy/bigbullapp-cs |
-| JetFilmIzle | movie, tv, anime | m3u8 | — | tümü | 1.0.0 | https://github.com/mhr-1453/nuvio-mhr-1453 |
 | JetFilmizle | movie, tv | m3u8, mp4 | — | tümü | 1.0.16 | https://github.com/csprofesor/csnuvio |
 | Kanald | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |
 | Koreanturk | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |
 | Kralfilmizle | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |
 | KultFilmler | movie, tv | hls, m3u8 | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
+| KültFilmler | movie, tv | m3u8, mp4 | — | tümü | 1.0.16 | https://github.com/csprofesor/csnuvio |
 | LiderFilm | movie, tv, series | hls, m3u8 | — | tümü | 1.8.45 | https://github.com/falsisdev/anthology |
 | Lovefilm | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |
+| M3u | movie, tv | mp4, mkv, hls, m3u8 | — | tümü | 1.0.0 | https://github.com/mooncrown04/nuviotr |
+| M3U Birleşik | movie | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/Wekmed/nuvio |
 | Minidiziizle | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |
 | Minikacocuk | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |
 | Minikago | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |
+| MoOnCrOwN M3U | movie, tv | mp4, mkv, hls, m3u8 | — | tümü | 1.0.1 | https://github.com/mooncrown04/nuviotr |
+| MoOnCrOwNDiziM3U | tv | mp4, mkv, hls, m3u8 | — | tümü | 1.0.0 | https://github.com/mooncrown04/nuviotr |
+| MoOnCrOwNFilmM3U | movie | mp4, mkv, hls, m3u8 | — | tümü | 1.0.0 | https://github.com/mooncrown04/nuviotr |
+| MoonVidmodyFilmDizi | movie, tv | mp4, mkv, hls, m3u8 | — | tümü | 1.0.0 | https://github.com/mooncrown04/nuviotr |
 | Netfilmizle | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |
 | NetMirror | movie, tv | m3u8, mp4 | — | kapalı: ios | 1.0.2 | https://github.com/mooncrown04/nuviotr |
 | Nowtv | movie, tv | m3u8, mp4 | — | tümü | 1.0.0 | https://github.com/F0Rextasy/bigbullapp-cs |

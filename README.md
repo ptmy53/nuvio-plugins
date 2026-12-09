@@ -41,13 +41,15 @@ https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/repo.json
 
 | | |
 |---|---|
-| Nuvio JS sağlayıcısı | **170** |
+| Nuvio JS sağlayıcısı | **178** |
 | Kaynak depo | 9 |
 | Platform | Nuvio Mobile, Nuvio TV, Android TV (tam sürüm) |
 | Dil | Türkçe ağırlıklı |
 | Format | HLS / M3U8 / MP4 / MKV |
 
 Sağlayıcıların tam listesi: **[PROVIDERS.md](PROVIDERS.md)**
+
+Katalog eklentileri ve cihazda kayıtlı tüm depolar: **[ADDONS.md](ADDONS.md)** / **[addons.json](addons.json)** / **[backup/nuvio-device-repos.json](backup/nuvio-device-repos.json)**
 
 ### Kaynaklar ve lisanslar
 
@@ -95,10 +97,10 @@ CloudStream: **Eklentiler → Depo ekle** yoluna bu adresi yapıştır.
 
 ## En fazla kaynak için (önerilen)
 
-- **Nuvio Mobile (Android/iOS):** `manifest.json` ekle (170 JS sağlayıcı). Mobile yalnızca bunu çalıştırır.
+- **Nuvio Mobile (Android/iOS):** `manifest.json` ekle (178 JS sağlayıcı). Mobile yalnızca bunu çalıştırır.
 - **Nuvio TV / Android TV tam sürüm:** **ikisini de ekle**. `manifest.json` + `plugins.json`. Böylece JS sağlayıcılar + 137 CloudStream `.cs3` uzantısı birlikte çalışır.
 
-## Neden 137 değil 170 sağlayıcı?
+## Neden 137 değil 178 sağlayıcı?
 
 `plugins.json` içindeki 137 kayıt derlenmiş CloudStream uzantısıdır (`.cs3`).
 Nuvio Mobile yalnızca JavaScript sağlayıcı çalıştırdığı için bu dosyalar orada

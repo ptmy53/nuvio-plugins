@@ -19,10 +19,6 @@ const SOURCES = [
     id: "anthology",
     repo: "https://github.com/falsisdev/anthology",
     manifestUrl: "https://raw.githubusercontent.com/falsisdev/anthology/main/manifest.json",
-    // Live/channel catalog entries are not stream providers for a TMDB id and
-    // would be invoked on every series search. Keep the manifest streams-only.
-    excludeTypes: ["channel"],
-    excludeIds: ["anthology_m3u"]
   },
   {
     // Anthology sometimes removes working providers from its manifest; keep
@@ -40,35 +36,21 @@ const SOURCES = [
     id: "csnuvio",
     repo: "https://github.com/csprofesor/csnuvio",
     manifestUrl: "https://raw.githubusercontent.com/csprofesor/csnuvio/main/manifest.json",
-    includeIds: [
-      "csnuvio-selcukflix",
-      "csnuvio-dizilla",
-      "csnuvio-dizipal",
-      "csnuvio-fullhdfilm",
-      "csnuvio-filmmakinesi",
-      "csnuvio-filmkovasi",
-      "csnuvio-jetfilmizle",
-      "csnuvio-dizigom",
-      "csnuvio-dizikorea",
-      "csnuvio-dizimag",
-      "csnuvio-tavsiyefilmizle",
-      "csnuvio-hintfilmizle",
-      "csnuvio-sezonlukdizi",
-      "csnuvio-sinematv",
-      "csnuvio-watch2movies"
-    ]
   },
   {
     id: "mooncrown",
     repo: "https://github.com/mooncrown04/nuviotr",
     manifestUrl: "https://raw.githubusercontent.com/mooncrown04/nuviotr/main/manifest.json",
-    includeIds: ["netmirror", "rec", "altiyuzaltmisaltifilm", "cinemacity"]
+    // Upstream manifest points to eklentiler/M3U/ListM3u.js (404); the real
+    // file lives at providers/M3U/ListM3u.js in the same repo.
+    filenameOverrides: {
+      "m3u.mooncrown.addon": "providers/M3U/ListM3u.js"
+    }
   },
   {
     id: "turkish-nuvio",
     repo: "https://github.com/fmustafayaman/turkish-nuvio",
     manifestUrl: "https://raw.githubusercontent.com/fmustafayaman/turkish-nuvio/main/manifest.json",
-    includeIds: ["fullhdfilm", "dizifilm", "dizibal"]
   },
   {
     // Ports of the same sites that appear in the newly merged CloudStream
@@ -202,7 +184,6 @@ const SOURCES = [
     id: "wekmed",
     repo: "https://github.com/Wekmed/nuvio",
     manifestUrl: "https://raw.githubusercontent.com/Wekmed/nuvio/main/manifest.json",
-    includeIds: ["filmekseni", "patron-setfilm", "diziyo", "cizgimax", "cizgivedizi", "dizilife"]
   },
   {
     // Repos currently registered on the TV box (Mi Box 3). Provider code stays
@@ -270,7 +251,8 @@ function normalizeEntry(scraper, source) {
   const supportedTypes = stringList(scraper.supportedTypes);
   const contentLanguage = stringList(scraper.contentLanguage);
   const formats = stringList(scraper.formats);
-  const filename = absoluteUrl(scraper.filename, source.manifestUrl);
+  const override = source.filenameOverrides?.[String(scraper.id || "").trim()];
+  const filename = absoluteUrl(override || scraper.filename, source.manifestUrl);
   return {
     ...scraper,
     id: String(scraper.id || "").trim(),

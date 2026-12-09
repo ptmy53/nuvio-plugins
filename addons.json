@@ -1,0 +1,50 @@
+{
+  "name": "PT Nuvio Katalog Eklentileri",
+  "description": "Nuvio TV / mobil icin katalog, altyazi ve ses eklentileri. Her addon ayri manifest URL'si olarak eklenir.",
+  "version": "1.0.0",
+  "author": "ptmy53",
+  "addons": [
+    {
+      "name": "SUPREME",
+      "id": "com.supreme.railway.addon",
+      "version": "0.1.9",
+      "types": [
+        "movie",
+        "series",
+        "anime",
+        "other"
+      ],
+      "url": "https://supreme.aqvenr.workers.dev/eyJwcm92aWRlcnMiOlsidG9ycmVudGlvIiwidG9ycmVudHNkYiIsInBpcGUiLCJtZXRlb3IiLCJtZWRpYWZ1c2lvbiIsImV6dHYiLCJ0cGIiLCIxMzM3eCIsIm55YWEiLCJydXRvciIsImtuYWJlbiIsImJpdHNlYXJjaCIsImJ0NGciLCJ0b3Jsb2NrIiwidG9ycmVudGZ1bmsiLCJydXRyYWNrZXIiLCJ5b3VyYml0dG9ycmVudCIsImV4dCJdLCJxdWFsaXR5RmlsdGVyIjpbIjRrIl0sIm1pblNlZWRlcnMiOjAsInNvcnRPcmRlciI6InF1YWxpdHkifQ/manifest.json"
+    },
+    {
+      "name": "Popcorn Notes (TR altyazı)",
+      "id": "community.popcorn-notes",
+      "version": "0.28.4",
+      "types": [
+        "movie",
+        "series"
+      ],
+      "url": "https://popcorn-notes.lsoares.workers.dev/langs=tur&skip=facts,trivia,goofs,ratings,characters&scares=on&soundtrack=on&sdh=on/manifest.json"
+    },
+    {
+      "name": "Turkish Audio Finder",
+      "id": "community.turkish-audio-finder",
+      "version": "2.0.0",
+      "types": [
+        "movie",
+        "series"
+      ],
+      "url": "https://gokef.github.io/turkish-audio-finder/manifest.json"
+    },
+    {
+      "name": "Son Eklenenler (Türkçe Dublaj)",
+      "id": "com.mhtakif.soneklenenler.dublaj",
+      "version": "1.0.0",
+      "types": [
+        "movie",
+        "series"
+      ],
+      "url": "https://mhtakif.github.io/SonEklenenler/manifest.json"
+    }
+  ]
+}
