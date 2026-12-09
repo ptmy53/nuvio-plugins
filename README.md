@@ -31,6 +31,8 @@ https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/plugins.json
 https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/repo.json
 ```
 
+**Kısa kod:** `ptnuvio` ([SHORTCODE.md](SHORTCODE.md) / [shortcode.json](shortcode.json) — cutt.ly etkinleştirmesi bekliyor; bugün çalışan kısa adres: `https://is.gd/fr3o91`)
+
 ### Nuvio Mobile (Android / iPhone, tam sürüm)
 
 1. **Ayarlar → İçerik ve Keşif → Eklentiler** bölümünü aç.
