@@ -44,7 +44,7 @@ https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/repo.json
 1. **Ayarlar → İçerik ve Keşif → Eklentiler → Depo ekle** bölümünü aç.
 2. `manifest.json` adresini yapıştır (kumandayla yazmak istersen yalnızca `ptmy53/nuvio-plugins` de yeterli).
 3. Depo yüklendikten sonra sağlayıcıları aç ve **Test** ile doğrula.
-4. CS3 destekli tam sürümde `plugins.json` adresini de ekle; katalog eklentilerini de ayrıca ekle.
+4. CS3 destekli tam sürümde CloudStream deposu olarak `repo.json` adresini ekle; katalog eklentilerini de ayrıca ekle.
 
 > Mağaza (Play Store / App Store) sürümlerinde eklentiler tamamen kapalıdır.
 > GitHub Releases üzerinden kurulan **tam/sideload** sürüm gerekir.
@@ -131,7 +131,11 @@ Nuvio TV Android tam sürümünde kullanılabilir; **Nuvio Mobile `.cs3` çalı�
 | BigBullApp CS | 138 |
 | **Toplam** | **696 kayıt → 298 sağlayıcı** (113 mükerrer ayıklanmış) |
 
-CloudStream: **Eklentiler → Depo ekle** yoluna bu adresi yapıştır.
+CloudStream: **Eklentiler → Depo ekle** yoluna `plugins.json` adresini değil,
+`repo.json` adresini yapıştır (`https://raw.githubusercontent.com/ptmy53/nuvio-plugins/main/repo.json`).
+CloudStream `repo.json` manifestini okur ve içindeki `pluginLists` üzerinden
+`plugins.json` listesini çeker. `plugins.json` adresini doğrudan yapıştırmak
+“Depo bulunamadı” hatasına yol açar.
 
 ## En fazla kaynak için (önerilen)
 
