@@ -16,7 +16,7 @@ Kaynak: Mi Box 3 (192.168.1.7), Nuvio 1.2.0-beta.5, Uzantılar ekranı (09.12.20
 | CVNFLIX TÜRKİYE | 24 | _(doğrulanmadı)_ |
 | izlelan | 38 | _(doğrulanmadı)_ |
 | Anthology | 33 | `https://raw.githubusercontent.com/falsisdev/anthology/main/manifest.json` |
-| Nuvio TR HD | 7 | _(doğrulanmadı)_ |
+| Nuvio TR HD | 7 | `https://burhanb3.github.io/nuvio-tr-hd/manifest.json` |
 | WioSinema | ? | _(doğrulanmadı)_ |
 | han's mega | 38 | _(doğrulanmadı)_ |
 | DiziBOX TV for Nuvio | 1 | _(doğrulanmadı)_ |

@@ -88,7 +88,7 @@ Katalog eklentileri, koleksiyonlar ve cihazda kayıtlı tüm depolar:
 | [Wiojelt/Nuvio-Addons](https://github.com/Wiojelt/Nuvio-Addons) | 27 | belirtilmemiş |
 | [justemir84/nuvio-dexter-plugin](https://github.com/justemir84/nuvio-dexter-plugin) | 17 | belirtilmemiş |
 | [jasoelys](https://nuvio.jasoelys.workers.dev/manifest.json) | 0 | belirtilmemiş |
-| [burhanb3/nuvio-tr-hd](https://github.com/burhanb3/nuvio-tr-hd) | 7 | belirtilmemiş |
+| [burhanb3/nuvio-tr-hd](https://github.com/burhanb3/nuvio-tr-hd) · [manifest](https://burhanb3.github.io/nuvio-tr-hd/manifest.json) | 7 | belirtilmemiş |
 | [onrcvndev/nuvio-plugin-tr](https://github.com/onrcvndev/nuvio-plugin-tr) | 3 | belirtilmemiş |
 | [tvmatik/nuviotr-live](https://github.com/tvmatik/nuviotr-live) | 2 | belirtilmemiş |
 | **Toplam** | **285** | |
